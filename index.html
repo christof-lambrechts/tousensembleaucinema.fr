@@ -224,6 +224,8 @@ body{max-width:var(--page-max);margin:0 auto;position:relative;isolation:isolate
  /* ticket en tampon, posé sur le coin haut droit du cadre des dates */
  .ticket{grid-column:1;grid-row:1;justify-self:start;align-self:start;width:132px;padding:10px 6px 9px;margin:-34px 0 0 calc(min(100%,460px) - 118px);transform:rotate(9deg);box-shadow:0 8px 18px #0002;z-index:1}
  .ticket b{font-size:46px}.ticket span{font-size:13px}
+ /* place au-dessus du tampon, qui dépasse du cadre */
+ .when{padding-top:clamp(64px,6vw,88px)}
  .find{padding-top:clamp(48px,6vw,80px)}
 }
 
