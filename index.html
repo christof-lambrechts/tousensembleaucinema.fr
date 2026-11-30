@@ -70,18 +70,15 @@ h1.sr,.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0
 /* finder */
 .find{background:linear-gradient(var(--cream2),var(--cream) 220px);padding:clamp(36px,5vw,64px) 0}
 .find h2 small{display:block;font:600 clamp(17px,1.8vw,20px)/1.3 Outfit,sans-serif;text-transform:none;text-shadow:none;color:var(--ink);margin-top:10px;letter-spacing:0}
-.filters{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px;background:var(--surf);padding:14px;border-radius:var(--r);box-shadow:0 2px 0 var(--line);margin-bottom:16px}
+.filters{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;background:var(--surf);padding:14px;border-radius:var(--r);box-shadow:0 2px 0 var(--line);margin-bottom:16px}
 .filters label{display:block;font-size:14px;font-weight:600;color:var(--mut);margin:0 0 4px 4px}
 .filters input,.filters select{width:100%;min-height:50px;font:16px Outfit,sans-serif;border:2px solid var(--field);border-radius:14px;padding:10px 14px;background:var(--surf);color:var(--ink)}
 .filters input:focus,.filters select:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px #fece0088}
-.qrow{display:flex;gap:8px}.qrow input{flex:1;min-width:0}.btn.go{min-height:48px;padding:8px 20px;flex:none}
 .chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{min-height:44px;border:2px solid var(--navy);border-radius:999px;background:var(--surf);color:var(--brand);padding:6px 16px;font:600 15px Outfit,sans-serif;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--navy);color:#fff}
 .chips .sep{width:1px;height:26px;background:var(--field);margin:0 4px}
 .reset{margin-left:auto;border:0;background:none;color:var(--magtx);font:600 15px Outfit,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
-/* grand écran : recherche et jours sur une seule ligne */
-@media(min-width:761px){.filters .chips{grid-column:auto;padding-bottom:2px}}
 @media(max-width:760px){.filters{grid-template-columns:minmax(0,1fr)}.reset{margin-left:0}}
 .split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;align-items:start}
 @media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}}
@@ -461,15 +458,9 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
 
 <section class="find" id="seances" tabindex="-1" aria-labelledby="t-seances">
   <div class="wrap">
-    <h2 id="t-seances"><span id="findTitle">Trouvez votre séance</span><small data-falc="Cherchez votre ville. Choisissez un cinéma. Réservez sur le site du cinéma.">Cherchez par ville, code postal ou cinéma, ou cliquez sur une région de la carte. La réservation se fait directement sur le site du cinéma.</small></h2>
-    <div class="mapbox">
-        <div class="fig"><svg id="map" role="group" aria-label="Carte de France des cinémas participants. Choisissez une région ou un cinéma."></svg>
-          <div class="maptools"><span class="tag" id="mapTag">Toute la France</span><button type="button" class="zoomout" id="zoomout" hidden>← Toute la France</button></div>
-        </div>
-        <p class="maphint">Cliquez sur une région pour zoomer, puis sur un point pour voir le cinéma.</p>
-      </div>
-    <form class="filters" id="filters" role="search">
-      <div class="q"><label for="q">Ville, code postal ou cinéma</label><div class="qrow"><input id="q" type="search" autocomplete="off" placeholder="Ex. : Lyon, 34000, Pathé…"><button type="submit" class="btn go">Rechercher</button></div></div>
+    <h2 id="t-seances"><span id="findTitle">Trouvez votre séance</span><small data-falc="Cherchez votre ville. Choisissez un cinéma. Réservez sur le site du cinéma.">Cherchez par ville, code postal ou nom de cinéma. La réservation se fait directement sur le site du cinéma.</small></h2>
+    <form class="filters" id="filters" role="search" onsubmit="return false">
+      <div class="q"><label for="q">Ville, code postal ou cinéma</label><input id="q" type="search" autocomplete="off" placeholder="Ex. : Lyon, 34000, Pathé…"></div>
       <div hidden><label for="film">Film</label><select id="film"><option value="">Tous les films</option></select></div>
       <div hidden><label for="region">Région</label><select id="region"><option value="">Toute la France</option></select></div>
       <div class="chips" role="group" aria-label="Filtres">
@@ -483,6 +474,12 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
       <div class="results">
         <div class="rhead"><p class="count" id="count" aria-live="polite"></p><a class="lnk" id="allLink" href="/seances">Voir toutes les séances →</a></div>
         <div class="list" id="list"></div>
+        <div class="mapbox" id="mapbox" hidden>
+        <div class="fig"><svg id="map" role="group" aria-label="Carte de France des cinémas participants. Choisissez une région ou un cinéma."></svg>
+          <div class="maptools"><span class="tag" id="mapTag">Toute la France</span><button type="button" class="zoomout" id="zoomout" hidden>← Toute la France</button></div>
+        </div>
+        <p class="maphint">Cliquez sur une région pour zoomer, puis sur un point pour voir le cinéma.</p>
+      </div>
         <button type="button" class="btn more" id="more" hidden>Voir plus de séances</button>
         <p class="all-cta"><a class="btn mag" id="allBtn" href="/seances">Voir toutes les séances</a></p>
         <p class="sample" id="sampleNote">Toutes les séances sont en version accessible quand le film la propose (audiodescription, sous-titres SME). Liste mise à jour régulièrement jusqu'au 15 décembre.</p>
@@ -627,6 +624,8 @@ const bboxOf=r=>{const p=svg.querySelector(`.rg[data-r="${CSS.escape(r)}"]`);if(
 let raf;const zoomTo=t=>{cancelAnimationFrame(raf);const a=vb.slice(),t0=performance.now(),red=document.documentElement.dataset.motion==='reduce';
  const step=n=>{const p=red?1:Math.min(1,(n-t0)/550),e=p<.5?2*p*p:1-(-2*p+2)**2/2;vb=a.map((v,i)=>v+(t[i]-v)*e);svg.setAttribute('viewBox',vb.join(' '));drawPins();if(p<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
 svg.setAttribute('viewBox',vb.join(' '));
+svg.addEventListener('click',()=>{if(st.q){st.q='';$('#q').value=''}},true);
+svg.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&st.q){st.q='';$('#q').value=''}},true);
 svg.addEventListener('click',e=>{const pin=e.target.closest('.pin');if(pin){select(pin.dataset.id,true);return}const rg=e.target.closest('.rg');if(rg){st.region=st.region===rg.dataset.r?'':rg.dataset.r;$('#region').value=st.region;update(true)}});
 svg.addEventListener('keydown',e=>{const pin=e.target.closest('.pin');if(pin&&(e.key==='Enter'||e.key===' ')){e.preventDefault();select(pin.dataset.id,true)}});
 
@@ -635,7 +634,7 @@ function sessionsOf(c){return c.seances.filter(s=>(!st.day||s.jour===st.day)&&(!
 function results(){const q=norm(st.q).trim();return CIN.filter(c=>(!st.region||c.region===st.region)&&(!q||norm(`${c.nom} ${c.ville} ${c.cp} ${c.region}`).includes(q)||(/^\d{2,5}$/.test(q)&&c.cp.startsWith(q)))&&sessionsOf(c).length).sort((a,b)=>a.ville.localeCompare(b.ville,'fr'))}
 let R=[];
 function drawPins(){const k=vb[2]/FULL[2],r=Math.max(2.2,9*k),ids=new Set(R.map(c=>c.id));
- $('#pins').innerHTML=R.filter(c=>c.lat!=null).map(c=>{const[x,y]=proj(c.lat,c.lng);return`<g class="pin${st.sel===c.id?' sel':''}" data-id="${esc(c.id)}" tabindex="0" role="button" aria-label="${esc(c.nom+', '+c.ville)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(st.sel===c.id?r*1.5:r).toFixed(2)}" stroke-width="${(r*.35).toFixed(2)}"/><title>${esc(c.nom+' – '+c.ville)}</title></g>`}).join('');
+ const P=R.length?R:CIN.filter(c=>sessionsOf(c).length);$('#pins').innerHTML=P.filter(c=>c.lat!=null).map(c=>{const[x,y]=proj(c.lat,c.lng);return`<g class="pin${st.sel===c.id?' sel':''}" data-id="${esc(c.id)}" tabindex="0" role="button" aria-label="${esc(c.nom+', '+c.ville)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(st.sel===c.id?r*1.5:r).toFixed(2)}" stroke-width="${(r*.35).toFixed(2)}"/><title>${esc(c.nom+' – '+c.ville)}</title></g>`}).join('');
  const sel=$('#pins .sel');if(sel)$('#pins').appendChild(sel)}
 const FILM=(()=>{const m=location.pathname.match(/\/film\/([a-z0-9-]+)/);return m?FILMS.find(f=>f.page===m[1])||null:null})();
 const FULL_PAGE=FILM!=null||location.pathname.replace(/\/$/,'').endsWith('/seances');
@@ -656,14 +655,14 @@ function update(zoom){R=results();
  const list=st.sel?[R.find(c=>c.id===st.sel),...R.filter(c=>c.id!==st.sel)]:R;
  const items=FULL_PAGE?list.flatMap(c=>sessionsOf(c).map((s,i)=>[c,s,i===0])).sort((a,b)=>a[0].id===st.sel?-1:b[0].id===st.sel?1:((a[1].jour==='sam'?'0':'1')+a[1].heure+a[0].ville).localeCompare((b[1].jour==='sam'?'0':'1')+b[1].heure+b[0].ville)):list;
  const qs=new URLSearchParams(Object.entries({q:st.q,film:st.film,region:st.region,jour:st.day}).filter(([k,v])=>v)).toString();$('#allLink').href=$('#allBtn').href='/seances'+(qs?'?'+qs:'');
- $('#list').innerHTML=st.load==='wait'?'<div class="empty" role="status"><p>Chargement des séances…</p></div>':st.load==='err'?`<div class="empty" role="alert"><p><strong>La liste des séances n'a pas pu être chargée.</strong></p><p><a href="${esc(SRC)}">Voir la liste sur culture-relax.org</a></p></div>`:R.length?(FULL_PAGE?items.map(([c,s,f])=>bigcard(c,s,f)).join(''):items.slice(0,st.shown).map(card).join('')):(FILM&&!CIN.some(c=>c.seances.some(s=>norm(s.film)===norm(FILM.id)))?`<div class="empty"><p><strong>Aucun cinéma n'a encore programmé ce film.</strong></p><p>La liste des séances est mise à jour jusqu'au 15 décembre. Les autres films de la sélection sont déjà à l'affiche.</p><a class="btn" href="/seances">Voir toutes les séances</a></div>`:`<div class="empty"><p><strong>Aucune séance ne correspond à votre recherche.</strong></p><p>Essayez une autre ville ou effacez les filtres. De nouveaux cinémas rejoignent l'opération chaque semaine.</p><button type="button" class="btn" data-reset>Effacer les filtres</button></div>`);
+ $('#list').innerHTML=st.load==='wait'?'<div class="empty" role="status"><p>Chargement des séances…</p></div>':st.load==='err'?`<div class="empty" role="alert"><p><strong>La liste des séances n'a pas pu être chargée.</strong></p><p><a href="${esc(SRC)}">Voir la liste sur culture-relax.org</a></p></div>`:R.length?(FULL_PAGE?items.map(([c,s,f])=>bigcard(c,s,f)).join(''):items.slice(0,st.shown).map(card).join('')):(FILM&&!CIN.some(c=>c.seances.some(s=>norm(s.film)===norm(FILM.id)))?`<div class="empty"><p><strong>Aucun cinéma n'a encore programmé ce film.</strong></p><p>La liste des séances est mise à jour jusqu'au 15 décembre. Les autres films de la sélection sont déjà à l'affiche.</p><a class="btn" href="/seances">Voir toutes les séances</a></div>`:(st.q.trim()?`<div class="empty" role="status"><p><strong>Aucun résultat sur ${esc(st.q.trim().replace(/^./,x=>x.toUpperCase()))} pour le moment.</strong></p><p>Voici la carte des cinémas participants : cliquez sur une région ou sur un point pour voir les cinémas les plus proches.</p></div>`:`<div class="empty"><p><strong>Aucune séance ne correspond à votre recherche.</strong></p><p>Essayez une autre ville ou effacez les filtres. De nouveaux cinémas rejoignent l'opération chaque semaine.</p><button type="button" class="btn" data-reset>Effacer les filtres</button></div>`));
+ // carte des cinémas : seulement quand la recherche ne donne rien
+ const vide=st.load==='ok'&&!R.length;$('#mapbox').hidden=!vide;
  $('#more').hidden=FULL_PAGE||R.length<=st.shown;$('#allBtn').parentNode.hidden=FULL_PAGE||!R.length;$('#allLink').hidden=FULL_PAGE;drawPins()}
 function select(id,fromMap){st.sel=st.sel===id?null:id;st.shown=Math.max(st.shown,6);update(false);
  if(st.sel&&fromMap){const el=document.getElementById('c-'+id);if(el&&innerWidth>900)el.scrollIntoView({block:'nearest',behavior:R0.dataset.motion==='reduce'?'auto':'smooth'});else if(el)el.scrollIntoView({block:'start'})}
  if(st.sel&&!fromMap){const c=CIN.find(x=>x.id===id);if(c.lat==null)return;const[x,y]=proj(c.lat,c.lng);const s=Math.min(vb[2],180);zoomTo([x-s/2,y-s/2,s,s])}}
 $('#list').addEventListener('click',e=>{const b=e.target.closest('[data-sel]');if(b)select(b.dataset.sel,false);if(e.target.closest('[data-reset]'))reset()});
-// « Rechercher » : la liste se met déjà à jour en tapant ; le bouton (ou Entrée) amène aux résultats
-$('#filters').addEventListener('submit',e=>{e.preventDefault();clearTimeout(tq);st.q=$('#q').value;st.shown=6;update(false);const r=$('#count');if(r){const nav=document.querySelector('header').offsetHeight+$('#filters').offsetHeight+16;scrollTo({top:scrollY+r.getBoundingClientRect().top-nav,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.dataset.motion==='reduce'?'instant':'smooth'});r.setAttribute('tabindex','-1');r.focus({preventScroll:true})}});
 let tq;$('#q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{st.q=e.target.value;st.shown=6;update(false)},120)});
 $('#film').addEventListener('change',e=>{st.film=e.target.value;update(false)});
 $('#region').addEventListener('change',e=>{st.region=e.target.value;st.shown=6;update(true)});
