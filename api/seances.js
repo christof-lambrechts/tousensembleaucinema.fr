@@ -62,7 +62,7 @@ async function lignesTableau() {
   const col = (...mots) => h.findIndex(x => mots.some(m => x.includes(m)));
   const C = { region: col('region'), nom: col('nom de votre cinema', 'nom du cinema'), rue: col('rue', 'adresse'), cp: col('code postal'), ville: col('ville'),
     participe: col('je participe'), jour: col('jour'), heure: col('horaire', 'heure'), film: col('film'), pmr: col('pmr'), site: col('site', 'lien', 'reservation'), afficher: col('afficher', 'valide') };
-  if (C.nom < 0 || C.ville < 0 || C.jour < 0) throw new Error('Colonnes du tableau non reconnues');
+  if (C.nom < 0 || C.ville < 0 || C.jour < 0) throw new Error('Colonnes du tableau non reconnues : ' + tete.slice(0, 14).map(x => String(x).split('\n')[0].slice(0, 40)).join(' | ') + ' (' + data.length + ' lignes)');
   const v = (r, k) => (C[k] >= 0 ? String(r[C[k]] || '').trim() : '');
   return data
     .filter(r => v(r, 'nom') && (C.participe < 0 || /^oui/i.test(v(r, 'participe'))) && !/^non/i.test(v(r, 'afficher')))
