@@ -214,11 +214,12 @@ html{background:var(--backdrop)}
 body{max-width:var(--page-max);margin:0 auto;position:relative;isolation:isolate}
 @media(min-width:1441px){body{box-shadow:0 0 48px #0005}:root[data-aff=contraste] body{box-shadow:none;outline:2px solid #000}}
 
-/* Ticket 5 € à cheval sur le bloc de recherche et de carte (grands écrans) */
+/* Ticket 5 € à côté des dates (grands écrans) */
 @media(min-width:901px){
  .when{z-index:2}
- .when .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .ticket{position:absolute;width:230px;right:max(5vw,calc((100% - 1240px)/2 + 48px));bottom:-86px;transform:rotate(-7deg);box-shadow:0 10px 24px #0002}
+ /* ticket posé à côté des dates, légèrement à cheval sur le cadre */
+ .when .wrap{grid-template-columns:minmax(0,1fr) 210px minmax(0,1.05fr)}
+ .ticket{width:210px;margin-left:-44px;transform:rotate(-7deg);box-shadow:0 10px 24px #0002;z-index:1}
  .find{padding-top:clamp(48px,6vw,80px)}
 }
 
@@ -406,7 +407,7 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
     <div class="intro">
       <p data-falc="Le 9 et le 10 janvier 2027, des cinémas de toute la France vous accueillent. La place coûte 5 euros. Tout le monde est bienvenu, avec ou sans handicap.">Pour sa 2ᵉ édition, <strong>Tous Ensemble au Cinéma</strong> revient dans des cinémas partout en France. Un week-end festif et inclusif pour partager la magie du grand écran, en famille ou entre amis, avec ou sans handicap.</p>
       <div class="kpi" aria-live="polite"><div><strong id="kC">0</strong>cinémas</div><div><strong id="kV">0</strong>villes</div><div><strong id="kR">0</strong>régions</div></div>
-      <div class="ctas"><a class="btn mag" href="#seances">Je participe →</a><a class="lnk" href="https://culture-relax.org/post/tous-ensemble-au-cinema-revient-les-9-et-10-janvier-2027-pour-sa-deuxieme-edition">Lire l'annonce sur culture-relax.org<span aria-hidden="true"> ↗</span></a></div>
+      <div class="ctas"><a class="btn mag" href="#seances">Je participe →</a></div>
     </div>
   </div>
 </section>
