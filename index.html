@@ -408,6 +408,14 @@ body.cinep .sequence,body.cinep .static-title,body.cinep .when,body.cinep .why,b
 .card:hover{box-shadow:0 2px 0 var(--line),0 14px 28px -18px #1e3d8366}
 .card .go{display:inline-block;margin:0 0 10px;font-size:14px;font-weight:700;color:var(--magtx)}
 .cine a.cl{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+
+/* Mobile : scène non bloquée (pas de grande zone vide), ouverture liée au passage à l'écran */
+:root[data-scene=mob] .pin-all{position:static}:root[data-scene=mob] .run-space{display:none}:root[data-scene=mob] .sequence{background:none}
+/* slogan : texte réservé aux lecteurs d'écran partout (il est écrit sur le rideau) */
+@media(max-width:650px){.static-title{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;padding:0!important;white-space:nowrap!important}.slogan{font-size:4.4cqw!important;width:50%!important;left:25%!important;top:14%!important}}
+/* panneau Affichage et FALC : sur petit écran, fenêtre fixe dans l'écran */
+.affp{white-space:normal}
+@media(max-width:700px){.affp{position:fixed;left:12px;right:12px;width:auto;top:calc(var(--nav-h,72px) + 8px);max-height:calc(100dvh - var(--nav-h,72px) - 20px);overflow:auto}}
 </style>
 </head>
 <body>
@@ -526,7 +534,7 @@ body.cinep .sequence,body.cinep .static-title,body.cinep .when,body.cinep .why,b
         <div class="list" id="list"></div>
         
         <p class="all-cta"><button type="button" class="btn more" id="more" hidden>Voir plus de séances</button><a class="btn mag" id="allBtn" href="/seances">Voir toutes les séances</a></p>
-        <div class="mapbox" id="mapbox">
+        <div class="mapbox" id="mapbox" hidden>
         <div class="fig"><svg id="map" role="group" aria-label="Carte de France des cinémas participants. Choisissez une région ou un cinéma."></svg>
           <div class="maptools"><span class="tag" id="mapTag">Toute la France</span><button type="button" class="zoomout" id="zoomout" hidden>← Toute la France</button></div>
         </div>
@@ -708,6 +716,8 @@ function update(zoom){R=results();
  const items=FULL_PAGE?list.flatMap(c=>sessionsOf(c).map((s,i)=>[c,s,i===0])).sort((a,b)=>a[0].id===st.sel?-1:b[0].id===st.sel?1:((a[1].jour==='sam'?'0':'1')+a[1].heure+a[0].ville).localeCompare((b[1].jour==='sam'?'0':'1')+b[1].heure+b[0].ville)):list;
  const qs=new URLSearchParams(Object.entries({q:st.q,film:st.film,region:st.region,jour:st.day}).filter(([k,v])=>v)).toString();$('#allLink').href=$('#allBtn').href='/seances'+(qs?'?'+qs:'');
  $('#list').innerHTML=st.load==='wait'?'<div class="empty" role="status"><p>Chargement des séances…</p></div>':st.load==='err'?`<div class="empty" role="alert"><p><strong>La liste des séances n'a pas pu être chargée.</strong></p><p><a href="${esc(SRC)}">Voir la liste sur culture-relax.org</a></p></div>`:R.length?(FULL_PAGE?items.map(([c,s,f])=>bigcard(c,s,f)).join(''):items.slice(0,st.shown).map(card).join('')):(FILM&&!CIN.some(c=>c.seances.some(s=>norm(s.film)===norm(FILM.id)))?`<div class="empty"><p><strong>Aucun cinéma n'a encore programmé ce film.</strong></p><p>La liste des séances est mise à jour jusqu'au 15 décembre. Les autres films de la sélection sont déjà à l'affiche.</p><a class="btn" href="/seances">Voir toutes les séances</a></div>`:(st.q.trim()?`<div class="empty" role="status"><p><strong>Aucun résultat sur ${esc(st.q.trim().replace(/^./,x=>x.toUpperCase()))} pour le moment.</strong></p><p>La carte ci-dessous montre tous les cinémas participants : cliquez sur une région ou sur un point pour voir les cinémas les plus proches.</p></div>`:`<div class="empty"><p><strong>Aucune séance ne correspond à votre recherche.</strong></p><p>Essayez une autre ville ou effacez les filtres. De nouveaux cinémas rejoignent l'opération chaque semaine.</p><button type="button" class="btn" data-reset>Effacer les filtres</button></div>`));
+ // carte des cinémas : seulement quand la recherche ne donne rien
+ $('#mapbox').hidden=!(st.load==='ok'&&!R.length);
  $('#more').hidden=FULL_PAGE||R.length<=st.shown;$('#allBtn').parentNode.hidden=FULL_PAGE||!R.length;$('#allLink').hidden=FULL_PAGE;drawPins()}
 function select(id,fromMap){st.sel=st.sel===id?null:id;st.shown=Math.max(st.shown,6);update(false);
  if(st.sel&&fromMap){const el=document.getElementById('c-'+id);if(el&&innerWidth>900)el.scrollIntoView({block:'nearest',behavior:R0.dataset.motion==='reduce'?'auto':'smooth'});else if(el)el.scrollIntoView({block:'start'})}
@@ -832,9 +842,11 @@ update(false);
   render();
  }
  function render(){
-  queued=false;const st=isStatic();R0.dataset.scene=st?'static':'anim';
+  queued=false;const st=isStatic();const mob=!st&&innerWidth<700;R0.dataset.scene=st?'static':(mob?'mob':'anim');
   const nav=header.getBoundingClientRect().height;
-  const p=st?1:clamp((nav-el.seq.getBoundingClientRect().top)/run);
+  // mobile : pas de blocage, le rideau s'ouvre pendant que la scène traverse l'écran
+  const top=el.seq.getBoundingClientRect().top;
+  const p=st?1:mob?clamp((innerHeight*.85-top)/(innerHeight*.6)):clamp((nav-top)/run);
   const index=st?6:(ready?Math.min(6,Math.floor(clamp((p-.12)/.50)*6+1e-7)):0);
   if(index!==last){el.curtain.src=files[index];last=index}
   el.curtain.style.visibility=(st&&!ready&&failed)?'hidden':'visible';
