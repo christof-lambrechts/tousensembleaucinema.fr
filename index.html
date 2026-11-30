@@ -269,7 +269,7 @@ body.full .list{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1f
 /* Bloc de recherche toujours accessible pendant le défilement (sous l'en-tête) */
 @media(min-width:761px){
  .filters{position:sticky;top:var(--nav-h,72px);z-index:15;box-shadow:0 2px 0 var(--line),0 10px 24px #1e3d8314}
- .find .mapbox{margin-bottom:14px}
+ .find .mapbox{margin-top:18px}
  .card,.bcard{scroll-margin-top:250px}
 }
 @media(max-width:760px){
@@ -474,14 +474,15 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
       <div class="results">
         <div class="rhead"><p class="count" id="count" aria-live="polite"></p><a class="lnk" id="allLink" href="/seances">Voir toutes les séances →</a></div>
         <div class="list" id="list"></div>
-        <div class="mapbox" id="mapbox" hidden>
+        
+        <button type="button" class="btn more" id="more" hidden>Voir plus de séances</button>
+        <p class="all-cta"><a class="btn mag" id="allBtn" href="/seances">Voir toutes les séances</a></p>
+        <div class="mapbox" id="mapbox">
         <div class="fig"><svg id="map" role="group" aria-label="Carte de France des cinémas participants. Choisissez une région ou un cinéma."></svg>
           <div class="maptools"><span class="tag" id="mapTag">Toute la France</span><button type="button" class="zoomout" id="zoomout" hidden>← Toute la France</button></div>
         </div>
         <p class="maphint">Cliquez sur une région pour zoomer, puis sur un point pour voir le cinéma.</p>
       </div>
-        <button type="button" class="btn more" id="more" hidden>Voir plus de séances</button>
-        <p class="all-cta"><a class="btn mag" id="allBtn" href="/seances">Voir toutes les séances</a></p>
         <p class="sample" id="sampleNote">Toutes les séances sont en version accessible quand le film la propose (audiodescription, sous-titres SME). Liste mise à jour régulièrement jusqu'au 15 décembre.</p>
       </div>
     </div>
@@ -624,8 +625,9 @@ const bboxOf=r=>{const p=svg.querySelector(`.rg[data-r="${CSS.escape(r)}"]`);if(
 let raf;const zoomTo=t=>{cancelAnimationFrame(raf);const a=vb.slice(),t0=performance.now(),red=document.documentElement.dataset.motion==='reduce';
  const step=n=>{const p=red?1:Math.min(1,(n-t0)/550),e=p<.5?2*p*p:1-(-2*p+2)**2/2;vb=a.map((v,i)=>v+(t[i]-v)*e);svg.setAttribute('viewBox',vb.join(' '));drawPins();if(p<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
 svg.setAttribute('viewBox',vb.join(' '));
-svg.addEventListener('click',()=>{if(st.q){st.q='';$('#q').value=''}},true);
-svg.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&st.q){st.q='';$('#q').value=''}},true);
+// recherche sans résultat : un clic sur la carte efface le texte tapé
+svg.addEventListener('click',()=>{if(st.q&&!R.length){st.q='';$('#q').value=''}},true);
+svg.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&st.q&&!R.length){st.q='';$('#q').value=''}},true);
 svg.addEventListener('click',e=>{const pin=e.target.closest('.pin');if(pin){select(pin.dataset.id,true);return}const rg=e.target.closest('.rg');if(rg){st.region=st.region===rg.dataset.r?'':rg.dataset.r;$('#region').value=st.region;update(true)}});
 svg.addEventListener('keydown',e=>{const pin=e.target.closest('.pin');if(pin&&(e.key==='Enter'||e.key===' ')){e.preventDefault();select(pin.dataset.id,true)}});
 
@@ -655,9 +657,7 @@ function update(zoom){R=results();
  const list=st.sel?[R.find(c=>c.id===st.sel),...R.filter(c=>c.id!==st.sel)]:R;
  const items=FULL_PAGE?list.flatMap(c=>sessionsOf(c).map((s,i)=>[c,s,i===0])).sort((a,b)=>a[0].id===st.sel?-1:b[0].id===st.sel?1:((a[1].jour==='sam'?'0':'1')+a[1].heure+a[0].ville).localeCompare((b[1].jour==='sam'?'0':'1')+b[1].heure+b[0].ville)):list;
  const qs=new URLSearchParams(Object.entries({q:st.q,film:st.film,region:st.region,jour:st.day}).filter(([k,v])=>v)).toString();$('#allLink').href=$('#allBtn').href='/seances'+(qs?'?'+qs:'');
- $('#list').innerHTML=st.load==='wait'?'<div class="empty" role="status"><p>Chargement des séances…</p></div>':st.load==='err'?`<div class="empty" role="alert"><p><strong>La liste des séances n'a pas pu être chargée.</strong></p><p><a href="${esc(SRC)}">Voir la liste sur culture-relax.org</a></p></div>`:R.length?(FULL_PAGE?items.map(([c,s,f])=>bigcard(c,s,f)).join(''):items.slice(0,st.shown).map(card).join('')):(FILM&&!CIN.some(c=>c.seances.some(s=>norm(s.film)===norm(FILM.id)))?`<div class="empty"><p><strong>Aucun cinéma n'a encore programmé ce film.</strong></p><p>La liste des séances est mise à jour jusqu'au 15 décembre. Les autres films de la sélection sont déjà à l'affiche.</p><a class="btn" href="/seances">Voir toutes les séances</a></div>`:(st.q.trim()?`<div class="empty" role="status"><p><strong>Aucun résultat sur ${esc(st.q.trim().replace(/^./,x=>x.toUpperCase()))} pour le moment.</strong></p><p>Voici la carte des cinémas participants : cliquez sur une région ou sur un point pour voir les cinémas les plus proches.</p></div>`:`<div class="empty"><p><strong>Aucune séance ne correspond à votre recherche.</strong></p><p>Essayez une autre ville ou effacez les filtres. De nouveaux cinémas rejoignent l'opération chaque semaine.</p><button type="button" class="btn" data-reset>Effacer les filtres</button></div>`));
- // carte des cinémas : seulement quand la recherche ne donne rien
- const vide=st.load==='ok'&&!R.length;$('#mapbox').hidden=!vide;
+ $('#list').innerHTML=st.load==='wait'?'<div class="empty" role="status"><p>Chargement des séances…</p></div>':st.load==='err'?`<div class="empty" role="alert"><p><strong>La liste des séances n'a pas pu être chargée.</strong></p><p><a href="${esc(SRC)}">Voir la liste sur culture-relax.org</a></p></div>`:R.length?(FULL_PAGE?items.map(([c,s,f])=>bigcard(c,s,f)).join(''):items.slice(0,st.shown).map(card).join('')):(FILM&&!CIN.some(c=>c.seances.some(s=>norm(s.film)===norm(FILM.id)))?`<div class="empty"><p><strong>Aucun cinéma n'a encore programmé ce film.</strong></p><p>La liste des séances est mise à jour jusqu'au 15 décembre. Les autres films de la sélection sont déjà à l'affiche.</p><a class="btn" href="/seances">Voir toutes les séances</a></div>`:(st.q.trim()?`<div class="empty" role="status"><p><strong>Aucun résultat sur ${esc(st.q.trim().replace(/^./,x=>x.toUpperCase()))} pour le moment.</strong></p><p>La carte ci-dessous montre tous les cinémas participants : cliquez sur une région ou sur un point pour voir les cinémas les plus proches.</p></div>`:`<div class="empty"><p><strong>Aucune séance ne correspond à votre recherche.</strong></p><p>Essayez une autre ville ou effacez les filtres. De nouveaux cinémas rejoignent l'opération chaque semaine.</p><button type="button" class="btn" data-reset>Effacer les filtres</button></div>`));
  $('#more').hidden=FULL_PAGE||R.length<=st.shown;$('#allBtn').parentNode.hidden=FULL_PAGE||!R.length;$('#allLink').hidden=FULL_PAGE;drawPins()}
 function select(id,fromMap){st.sel=st.sel===id?null:id;st.shown=Math.max(st.shown,6);update(false);
  if(st.sel&&fromMap){const el=document.getElementById('c-'+id);if(el&&innerWidth>900)el.scrollIntoView({block:'nearest',behavior:R0.dataset.motion==='reduce'?'auto':'smooth'});else if(el)el.scrollIntoView({block:'start'})}
