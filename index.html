@@ -267,18 +267,16 @@ body.full .list{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1f
 @media(max-width:480px){.bcard{grid-template-columns:96px minmax(0,1fr);gap:12px;padding:12px}.bc h3{font-size:19px}}
 :root[data-aff=contraste] .bcard{border:2px solid #000;box-shadow:none}
 
-/* Bloc de recherche toujours accessible pendant le défilement (sous l'en-tête) */
+/* Bloc de recherche : reste à sa place dans la page (non collant) */
 @media(min-width:761px){
- .filters{position:sticky;top:var(--nav-h,72px);z-index:15;box-shadow:0 2px 0 var(--line),0 10px 24px #1e3d8314}
  .find .mapbox{margin-top:18px}
- .card,.bcard{scroll-margin-top:250px}
+ .card,.bcard{scroll-margin-top:96px}
 }
 @media(max-width:760px){
- .filters{position:sticky;top:var(--nav-h,72px);z-index:15;box-shadow:0 8px 20px #1e3d8318}
  .filters{gap:8px;padding:10px}.filters label{font-size:13px;margin-bottom:2px}
  .filters input,.filters select{min-height:46px}
  .filters .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.filters .chips>*{flex:none}
- .card,.bcard{scroll-margin-top:230px}
+ .card,.bcard{scroll-margin-top:90px}
 }
 
 /* Cartes films : la carte entière est le lien (un seul lien, étendu) */
@@ -377,6 +375,37 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
 .kpi strong{font-variant-numeric:tabular-nums}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;translate:none}}
 :root[data-motion=reduce] .rv{opacity:1;translate:none}
+
+/* Page cinéma */
+body.cinep .sequence,body.cinep .static-title,body.cinep .when,body.cinep .why,body.cinep .films,body.cinep .faq,body.cinep .find{display:none}
+.cpage{background:var(--band);color:#fff;padding:clamp(24px,4vw,48px) 0 0}
+.cpage .back{margin:0 0 14px}.cpage .back .lnk{color:#fff}
+.cpage h1{font:400 clamp(36px,5vw,60px)/1 Anton,sans-serif;text-transform:uppercase;margin:0 0 10px;text-shadow:3px 3px 0 var(--mag)}
+.caddr{font-weight:700;color:#fece00;font-size:19px;margin:0 0 12px}
+.cfalc{max-width:68ch;margin:0 0 14px}
+.cbadges{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.cbadges li{background:#ffffff1f;border:1px solid #ffffff55;border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.cpage h2{color:#fff;text-shadow:3px 3px 0 var(--mag);font-size:clamp(28px,4vw,40px)}
+.cseances{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.cseances li{position:relative;display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;background:var(--surf);color:var(--ink);border-radius:var(--r);padding:12px}
+.cseances .aff{width:96px}
+.cseances time{display:block;font-weight:800;color:var(--magtx);font-size:18px}
+.cseances b{display:block;font-size:20px;color:var(--brand);line-height:1.2;margin:2px 0 4px}
+.cseances a{font-weight:700;color:var(--magtx)}
+.cctas{display:flex;flex-wrap:wrap;gap:12px;margin:0;padding-bottom:clamp(28px,4vw,48px)}
+.cctas .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.cnear{background:var(--cream);color:var(--ink);padding:clamp(28px,4vw,48px) 0}
+.cnear h2{color:var(--brand);text-shadow:3px 3px 0 var(--yel)}
+/* Cartes cinéma : la carte entière mène à la fiche du cinéma */
+.card{position:relative}
+.card h3 a.cl{color:var(--brand);text-decoration:none}
+.card h3 a.cl::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.card:hover h3 a.cl{text-decoration:underline}
+.card h3 a.cl:focus-visible{outline:none}.card:focus-within{outline:4px solid var(--yel);outline-offset:3px}
+.card .btn,.card a:not(.cl){position:relative;z-index:1}
+.card:hover{box-shadow:0 2px 0 var(--line),0 14px 28px -18px #1e3d8366}
+.card .go{display:inline-block;margin:0 0 10px;font-size:14px;font-weight:700;color:var(--magtx)}
+.cine a.cl{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -453,6 +482,24 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
       <h2 id="fBaT">La bande-annonce</h2>
       <div class="vwrap"><video id="fVideo" controls preload="none" playsinline aria-labelledby="fBaT"></video></div>
       <p class="sample">Bande-annonce fournie par AlloCiné. Le son démarre seulement si vous lancez la vidéo.</p>
+    </div>
+  </div>
+</section>
+<section class="cpage" id="cpage" hidden aria-labelledby="cTitre">
+  <div class="wrap">
+    <p class="back"><a class="lnk" href="/seances">← Toutes les séances</a></p>
+    <h1 id="cTitre"></h1>
+    <p class="caddr" id="cAddr"></p>
+    <p class="cfalc" id="cIntro" data-falc="Ce cinéma participe à Tous Ensemble au Cinéma. La séance coûte 5 euros. Pour réserver, allez sur le site du cinéma.">Ce cinéma participe à Tous Ensemble au Cinéma les 9 et 10 janvier 2027 : une séance relax ouverte à tous, à 5 € la place. La réservation se fait directement auprès du cinéma.</p>
+    <ul class="cbadges" id="cBadges"></ul>
+    <h2 id="cSeT">Sa séance</h2>
+    <ul class="cseances" id="cSeances" aria-labelledby="cSeT"></ul>
+    <p class="cctas" id="cCtas"></p>
+  </div>
+  <div class="cnear" id="cNear" hidden>
+    <div class="wrap">
+      <h2 id="cNearT">Autres cinémas proches</h2>
+      <div class="list" id="cNearList"></div>
     </div>
   </div>
 </section>
@@ -641,12 +688,13 @@ function drawPins(){const k=vb[2]/FULL[2],r=Math.max(2.2,9*k),ids=new Set(R.map(
 const FILM=(()=>{const m=location.pathname.match(/\/film\/([a-z0-9-]+)/);return m?FILMS.find(f=>f.page===m[1])||null:null})();
 const FULL_PAGE=FILM!=null||location.pathname.replace(/\/$/,'').endsWith('/seances');
 const bookBtn=c=>{const q=encodeURIComponent(c.nom+' '+c.ville+' cinéma');return c.url?`<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener">Réserver sur le site du cinéma<span aria-hidden="true"> ↗</span><span class="vh"> (nouvel onglet)</span></a>`:`<a class="btn ghost" href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Trouver le site du cinéma<span aria-hidden="true"> ↗</span><span class="vh"> (recherche Google, nouvel onglet)</span></a>`};
+const cslug=c=>norm(norm(c.nom).includes(norm(c.ville))?c.nom:c.nom+' '+c.ville).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const poster=(f,cls)=>f.affiche?`<img class="${cls}" src="${esc(f.affiche)}" alt="" loading="lazy">`:`<span class="${cls} noposter" aria-hidden="true"></span>`;
-function card(c){const ss=sessionsOf(c);return`<article class="card${st.sel===c.id?' sel':''}" id="c-${esc(c.id)}"><h3><button type="button" data-sel="${esc(c.id)}">${esc(c.nom)}</button></h3><p class="addr">${c.rue?esc(c.rue)+', ':''}${esc([c.cp,c.ville].filter(Boolean).join(' '))} · ${esc(c.region)}</p>
+function card(c){const ss=sessionsOf(c);return`<article class="card${st.sel===c.id?' sel':''}" id="c-${esc(c.id)}"><h3><a class="cl" href="/cinema/${esc(cslug(c))}">${esc(c.nom)}</a></h3><p class="addr">${c.rue?esc(c.rue)+', ':''}${esc([c.cp,c.ville].filter(Boolean).join(' '))} · ${esc(c.region)}</p>
  <ul class="ss">${ss.map(s=>`<li>${poster(fobj(s.film),'mini')}<span><time>${esc(DAY[s.jour])} · ${esc(s.heure.replace(':','h'))}</time><span class="film">${esc(ftitle(s.film))}</span></span></li>`).join('')}</ul>
- ${bookBtn(c)}</article>`}
+ <span class="go" aria-hidden="true">Voir la fiche du cinéma →</span><br>${bookBtn(c)}</article>`}
 /* grande carte : une séance, avec l'affiche */
-function bigcard(c,s,first){const f=fobj(s.film);return`<article class="bcard${st.sel===c.id?' sel':''}"${first?` id="c-${esc(c.id)}"`:''}>${poster(f,'aff')}<div class="bc"><p class="when2"><time>${esc(DAY[s.jour])} janvier · ${esc(s.heure.replace(':','h'))}</time></p><h3>${esc(f.titre)}</h3><p class="cine"><button type="button" data-sel="${esc(c.id)}">${esc(c.nom)}</button><br><span class="addr">${c.rue?esc(c.rue)+', ':''}${esc([c.cp,c.ville].filter(Boolean).join(' '))} · ${esc(c.region)}</span></p>${bookBtn(c)}${f.page?`<a class="lnk sm" href="/film/${esc(f.page)}">Le film et sa bande-annonce</a>`:''}</div></article>`}
+function bigcard(c,s,first){const f=fobj(s.film);return`<article class="bcard${st.sel===c.id?' sel':''}"${first?` id="c-${esc(c.id)}"`:''}>${poster(f,'aff')}<div class="bc"><p class="when2"><time>${esc(DAY[s.jour])} janvier · ${esc(s.heure.replace(':','h'))}</time></p><h3>${esc(f.titre)}</h3><p class="cine"><a class="cl" href="/cinema/${esc(cslug(c))}">${esc(c.nom)}</a><br><span class="addr">${c.rue?esc(c.rue)+', ':''}${esc([c.cp,c.ville].filter(Boolean).join(' '))} · ${esc(c.region)}</span></p>${bookBtn(c)}${f.page?`<a class="lnk sm" href="/film/${esc(f.page)}">Le film et sa bande-annonce</a>`:''}</div></article>`}
 function update(zoom){R=results();
  $$('.rg').forEach(p=>{p.classList.toggle('on',p.dataset.r===st.region);p.classList.toggle('dim',!!st.region&&p.dataset.r!==st.region)});
  if(zoom)zoomTo(st.region?bboxOf(st.region):FULL);
@@ -705,7 +753,27 @@ function boot(list){CIN=list;st.load='ok';
  if(FILM)$('#film').value=FILM.id;
  $$('#fl [data-film]').forEach(b=>{const k=n[norm(b.dataset.film)]||0;b.textContent=k?`${k} séance${k>1?'s':''} · bande-annonce`:'Séances bientôt annoncées'});if(FILM){const k=n[norm(FILM.id)]||0;$('#fCount').textContent=k?`${k} séance${k>1?'s':''} les 9 et 10 janvier 2027, à 5 € la place.`:'Les séances de ce film seront bientôt annoncées.'}
  const P=new URLSearchParams(location.search);if(P.get('q')){st.q=P.get('q');$('#q').value=st.q}if(P.get('film')){st.film=P.get('film');$('#film').value=st.film}if(P.get('region')){st.region=P.get('region');$('#region').value=st.region}if(P.get('jour')){st.day=P.get('jour');$$('[data-day]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.day===st.day))}
- update(!!st.region)}
+ update(!!st.region);if(CINE)cinePage()}
+
+// Page cinéma : /cinema/<nom-ville>
+const CINE=(location.pathname.match(/^\/cinema\/([a-z0-9-]+)/)||[])[1]||null;
+function cinePage(){const c=CIN.find(x=>cslug(x)===CINE);
+ if(!c){$('#cTitre').textContent='Cinéma introuvable';$('#cAddr').textContent='Ce cinéma ne figure pas (ou plus) dans la liste des séances.';$('#cIntro').hidden=true;$('#cSeT').hidden=true;$('#cCtas').innerHTML='<a class="btn" href="/seances">Voir toutes les séances</a>';return}
+ document.title=c.nom+' · '+c.ville+' · Tous Ensemble au Cinéma';
+ $('#cTitre').textContent=c.nom;
+ $('#cAddr').textContent=[c.rue,[c.cp,c.ville].filter(Boolean).join(' ')].filter(Boolean).join(', ')+' · '+c.region;
+ const b=[];if(c.pmr)b.push('Salle accessible en fauteuil roulant');b.push('5 € la séance');b.push('Séance relax : son modéré, lumière douce, pas de publicité');
+ $('#cBadges').innerHTML=b.map(x=>`<li>${esc(x)}</li>`).join('');
+ const ss=[...c.seances].sort((a,b)=>(a.jour+a.heure).localeCompare(b.jour+b.heure)).sort((a,b)=>(a.jour==='sam'?0:1)-(b.jour==='sam'?0:1));
+ $('#cSeT').textContent=ss.length>1?'Ses séances':'Sa séance';
+ $('#cSeances').innerHTML=ss.map(s=>{const f=fobj(s.film);return`<li>${poster(f,'aff')}<div><time>${esc(DAY[s.jour])} janvier 2027 · ${esc(s.heure.replace(':','h'))}</time><b>${esc(f.titre)}</b>${f.page?`<a href="/film/${esc(f.page)}">Le film et sa bande-annonce</a>`:''}</div></li>`}).join('');
+ const dest=c.lat!=null?`${c.lat},${c.lng}`:encodeURIComponent([c.nom,c.rue,c.cp,c.ville].filter(Boolean).join(' '));
+ $('#cCtas').innerHTML=bookBtn(c)+`<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=${dest}" target="_blank" rel="noopener">Itinéraire<span aria-hidden="true"> ↗</span><span class="vh"> (Google Maps, nouvel onglet)</span></a>`;
+ // les 4 cinémas les plus proches
+ if(c.lat!=null){const d=x=>Math.hypot((x.lat-c.lat)*111,(x.lng-c.lng)*111*Math.cos(c.lat*Math.PI/180));
+  const near=CIN.filter(x=>x!==c&&x.lat!=null).sort((a,b)=>d(a)-d(b)).slice(0,4);
+  if(near.length){$('#cNearList').innerHTML=near.map(card).join('');$('#cNear').hidden=false}}}
+if(CINE){document.body.classList.add('cinep');$('#cpage').hidden=false;document.title='Cinéma · Tous Ensemble au Cinéma'}
 if(FILM){st.film=FILM.id;$('#film').value=FILM.id;$('#fpage').hidden=false;document.body.classList.add('filmp');
  document.title=FILM.titre+' · Tous Ensemble au Cinéma';$('#fTitre').textContent=FILM.titre;$('#fAff').src=FILM.affiche;$('#fAff').alt='Affiche du film '+FILM.titre;
  fetch('/api/film?slug='+encodeURIComponent(FILM.strapi)).then(r=>r.ok?r.json():null).then(f=>{if(!f)return;
