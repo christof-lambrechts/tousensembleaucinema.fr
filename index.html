@@ -268,11 +268,12 @@ body.full .list{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1f
 
 /* Bloc de recherche toujours accessible pendant le défilement (sous l'en-tête) */
 @media(min-width:761px){
- .filters{position:sticky;top:65px;z-index:15;box-shadow:0 2px 0 var(--line),0 10px 24px #1e3d8314}
+ .filters{position:sticky;top:var(--nav-h,72px);z-index:15;box-shadow:0 2px 0 var(--line),0 10px 24px #1e3d8314}
+ .find .mapbox{margin-bottom:14px}
  .card,.bcard{scroll-margin-top:250px}
 }
 @media(max-width:760px){
- .filters{position:sticky;top:65px;z-index:15;box-shadow:0 8px 20px #1e3d8318}
+ .filters{position:sticky;top:var(--nav-h,72px);z-index:15;box-shadow:0 8px 20px #1e3d8318}
  .filters{gap:8px;padding:10px}.filters label{font-size:13px;margin-bottom:2px}
  .filters input,.filters select{min-height:46px}
  .filters .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.filters .chips>*{flex:none}
@@ -458,6 +459,12 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
 <section class="find" id="seances" tabindex="-1" aria-labelledby="t-seances">
   <div class="wrap">
     <h2 id="t-seances"><span id="findTitle">Trouvez votre séance</span><small data-falc="Cherchez votre ville. Choisissez un cinéma. Réservez sur le site du cinéma.">Cherchez par ville, code postal ou cinéma, ou cliquez sur une région de la carte. La réservation se fait directement sur le site du cinéma.</small></h2>
+    <div class="mapbox">
+        <div class="fig"><svg id="map" role="group" aria-label="Carte de France des cinémas participants. Choisissez une région ou un cinéma."></svg>
+          <div class="maptools"><span class="tag" id="mapTag">Toute la France</span><button type="button" class="zoomout" id="zoomout" hidden>← Toute la France</button></div>
+        </div>
+        <p class="maphint">Cliquez sur une région pour zoomer, puis sur un point pour voir le cinéma.</p>
+      </div>
     <form class="filters" id="filters" role="search" onsubmit="return false">
       <div class="q"><label for="q">Ville, code postal ou cinéma</label><input id="q" type="search" autocomplete="off" placeholder="Ex. : Lyon, 34000, Pathé…"></div>
       <div><label for="film">Film</label><select id="film"><option value="">Tous les films</option></select></div>
@@ -470,12 +477,6 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
       </div>
     </form>
     <div class="split">
-      <div class="mapbox">
-        <div class="fig"><svg id="map" role="group" aria-label="Carte de France des cinémas participants. Choisissez une région ou un cinéma."></svg>
-          <div class="maptools"><span class="tag" id="mapTag">Toute la France</span><button type="button" class="zoomout" id="zoomout" hidden>← Toute la France</button></div>
-        </div>
-        <p class="maphint">Cliquez sur une région pour zoomer, puis sur un point pour voir le cinéma.</p>
-      </div>
       <div class="results">
         <div class="rhead"><p class="count" id="count" aria-live="polite"></p><a class="lnk" id="allLink" href="/seances">Voir toutes les séances →</a></div>
         <div class="list" id="list"></div>
