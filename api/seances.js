@@ -55,8 +55,18 @@ function parseCSV(txt) {
 
 // Onglet public du tableau : colonnes reconnues par leur intitulé (l'ordre importe peu).
 // Seules les colonnes publiques sont lues ; les coordonnées des responsables ne doivent pas figurer dans cet onglet.
+// Accepte le lien « Publier sur le Web » (CSV ou page web) ou le lien d'édition de l'onglet
+function lienCSV(u) {
+  const m = u.match(/docs\.google\.com\/spreadsheets\/d\/(e\/)?([^/]+)\/([a-z]+)/i);
+  if (!m) return u;
+  const gid = (u.match(/gid=(\d+)/) || [])[1];
+  if (m[1]) return `https://docs.google.com/spreadsheets/d/e/${m[2]}/pub?output=csv${gid ? '&single=true&gid=' + gid : ''}`;
+  return `https://docs.google.com/spreadsheets/d/${m[2]}/export?format=csv${gid ? '&gid=' + gid : ''}`;
+}
+
 async function lignesTableau() {
-  const txt = await (await fetch(SHEET_CSV_URL, { redirect: 'follow' })).text();
+  const txt = await (await fetch(lienCSV(SHEET_CSV_URL), { redirect: 'follow' })).text();
+  if (/^\s*<(!doctype|html)/i.test(txt)) throw new Error(/accounts\.google|ServiceLogin|signin/i.test(txt) ? 'le tableau demande une connexion Google : publier l’onglet Site sur le Web (format CSV)' : 'le lien renvoie une page web et non un fichier CSV : publier l’onglet Site sur le Web au format CSV');
   const [tete, ...data] = parseCSV(txt);
   const h = tete.map(norm);
   const col = (...mots) => h.findIndex(x => mots.some(m => x.includes(m)));
