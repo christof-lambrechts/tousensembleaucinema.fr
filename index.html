@@ -74,6 +74,7 @@ h1.sr,.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0
 .filters label{display:block;font-size:14px;font-weight:600;color:var(--mut);margin:0 0 4px 4px}
 .filters input,.filters select{width:100%;min-height:50px;font:16px Outfit,sans-serif;border:2px solid var(--field);border-radius:14px;padding:10px 14px;background:var(--surf);color:var(--ink)}
 .filters input:focus,.filters select:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px #fece0088}
+.qrow{display:flex;gap:8px}.qrow input{flex:1;min-width:0}.btn.go{min-height:48px;padding:8px 20px;flex:none}
 .chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{min-height:44px;border:2px solid var(--navy);border-radius:999px;background:var(--surf);color:var(--brand);padding:6px 16px;font:600 15px Outfit,sans-serif;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--navy);color:#fff}
@@ -467,8 +468,8 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
         </div>
         <p class="maphint">Cliquez sur une région pour zoomer, puis sur un point pour voir le cinéma.</p>
       </div>
-    <form class="filters" id="filters" role="search" onsubmit="return false">
-      <div class="q"><label for="q">Ville, code postal ou cinéma</label><input id="q" type="search" autocomplete="off" placeholder="Ex. : Lyon, 34000, Pathé…"></div>
+    <form class="filters" id="filters" role="search">
+      <div class="q"><label for="q">Ville, code postal ou cinéma</label><div class="qrow"><input id="q" type="search" autocomplete="off" placeholder="Ex. : Lyon, 34000, Pathé…"><button type="submit" class="btn go">Rechercher</button></div></div>
       <div hidden><label for="film">Film</label><select id="film"><option value="">Tous les films</option></select></div>
       <div hidden><label for="region">Région</label><select id="region"><option value="">Toute la France</option></select></div>
       <div class="chips" role="group" aria-label="Filtres">
@@ -661,6 +662,8 @@ function select(id,fromMap){st.sel=st.sel===id?null:id;st.shown=Math.max(st.show
  if(st.sel&&fromMap){const el=document.getElementById('c-'+id);if(el&&innerWidth>900)el.scrollIntoView({block:'nearest',behavior:R0.dataset.motion==='reduce'?'auto':'smooth'});else if(el)el.scrollIntoView({block:'start'})}
  if(st.sel&&!fromMap){const c=CIN.find(x=>x.id===id);if(c.lat==null)return;const[x,y]=proj(c.lat,c.lng);const s=Math.min(vb[2],180);zoomTo([x-s/2,y-s/2,s,s])}}
 $('#list').addEventListener('click',e=>{const b=e.target.closest('[data-sel]');if(b)select(b.dataset.sel,false);if(e.target.closest('[data-reset]'))reset()});
+// « Rechercher » : la liste se met déjà à jour en tapant ; le bouton (ou Entrée) amène aux résultats
+$('#filters').addEventListener('submit',e=>{e.preventDefault();clearTimeout(tq);st.q=$('#q').value;st.shown=6;update(false);const r=$('#count');if(r){const nav=document.querySelector('header').offsetHeight+$('#filters').offsetHeight+16;scrollTo({top:scrollY+r.getBoundingClientRect().top-nav,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.dataset.motion==='reduce'?'instant':'smooth'});r.setAttribute('tabindex','-1');r.focus({preventScroll:true})}});
 let tq;$('#q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{st.q=e.target.value;st.shown=6;update(false)},120)});
 $('#film').addEventListener('change',e=>{st.film=e.target.value;update(false)});
 $('#region').addEventListener('change',e=>{st.region=e.target.value;st.shown=6;update(true)});
