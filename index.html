@@ -445,7 +445,7 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
         <p class="fmeta" id="fMeta"></p>
         <p class="fresume" id="fResume"></p>
         <p class="fcount" id="fCount"></p>
-        <p class="fctas"><a class="btn mag" href="#seances">Voir les séances de ce film</a><a class="lnk" id="fFiche" href="">La fiche du film sur culture-relax.org</a></p>
+        <p class="fctas"><a class="btn mag" href="#seances">Voir les séances de ce film</a></p>
       </div>
     </div>
     <div class="ftrailer" id="fTrailer" hidden>
@@ -706,7 +706,7 @@ function boot(list){CIN=list;st.load='ok';
  const P=new URLSearchParams(location.search);if(P.get('q')){st.q=P.get('q');$('#q').value=st.q}if(P.get('film')){st.film=P.get('film');$('#film').value=st.film}if(P.get('region')){st.region=P.get('region');$('#region').value=st.region}if(P.get('jour')){st.day=P.get('jour');$$('[data-day]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.day===st.day))}
  update(!!st.region)}
 if(FILM){st.film=FILM.id;$('#film').value=FILM.id;$('#fpage').hidden=false;document.body.classList.add('filmp');
- document.title=FILM.titre+' · Tous Ensemble au Cinéma';$('#fTitre').textContent=FILM.titre;$('#fAff').src=FILM.affiche;$('#fAff').alt='Affiche du film '+FILM.titre;$('#fFiche').href=FILM.fiche;
+ document.title=FILM.titre+' · Tous Ensemble au Cinéma';$('#fTitre').textContent=FILM.titre;$('#fAff').src=FILM.affiche;$('#fAff').alt='Affiche du film '+FILM.titre;
  fetch('/api/film?slug='+encodeURIComponent(FILM.strapi)).then(r=>r.ok?r.json():null).then(f=>{if(!f)return;
   $('#fMeta').textContent=[f.genres,f.duree,f.realisateur&&('De '+f.realisateur)].filter(Boolean).join(' · ');$('#fResume').textContent=f.resume;
   if(f.bandeAnnonce){const v=$('#fVideo');v.src=f.bandeAnnonce;$('#fTrailer').hidden=false}}).catch(()=>{});}
