@@ -84,9 +84,9 @@ async function lignesArticle() {
 
 module.exports = async (req, res) => {
   try {
-    let rows, source = `https://culture-relax.org/post/${SLUG}`, maj = null;
+    let rows, source = `https://culture-relax.org/post/${SLUG}`, maj = null, tableau = SHEET_CSV_URL ? 'configuré' : 'non configuré';
     if (SHEET_CSV_URL) {
-      try { rows = await lignesTableau(); source = 'tableau des inscriptions'; } catch (e) { rows = null; }
+      try { rows = await lignesTableau(); source = 'tableau des inscriptions'; tableau = 'ok, ' + rows.length + ' lignes'; } catch (e) { rows = null; tableau = 'erreur : ' + String(e.message || e); }
     }
     if (!rows || !rows.length) { const a = await lignesArticle(); rows = a.rows; maj = a.maj; }
 
@@ -158,7 +158,7 @@ module.exports = async (req, res) => {
     }));
 
     res.setHeader('Cache-Control', 's-maxage=600, stale-while-revalidate=86400');
-    res.status(200).json({ source, majArticle: maj, cinemas });
+    res.status(200).json({ source, tableau, majArticle: maj, cinemas });
   } catch (e) {
     res.setHeader('Cache-Control', 's-maxage=60');
     res.status(502).json({ erreur: String(e.message || e) });
