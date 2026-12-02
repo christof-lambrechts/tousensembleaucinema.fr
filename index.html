@@ -51,7 +51,7 @@ header .wrap.hd{max-width:none;padding:0 clamp(16px,2.2vw,32px)}
 .sticker span{font-weight:500}
 h1.sr,.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* date band */
-.when{background:var(--cream);padding:clamp(28px,4vw,56px) 0 clamp(36px,5vw,64px);position:relative}
+.when{background:var(--surf);padding:clamp(28px,4vw,56px) 0 clamp(36px,5vw,64px);position:relative}
 .when .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.8fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
 .datebox{border:5px solid var(--magtx);border-radius:28px 34px 26px 38px;padding:18px 26px;color:var(--magtx);text-align:center;transform:rotate(-1deg);background:var(--surf)9e8}
 .datebox b{display:block;font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1.05}
@@ -319,7 +319,7 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
 .pinned{position:relative;height:var(--scene-h);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fefefe;isolation:isolate}
 /* fond de la scène : même papier et même filtre que le décor, pour que les marges se confondent avec le dessin */
 /* fond de la scène : crème des dates en haut, crème de la recherche en bas */
-.pinned::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--cream),var(--cream2));z-index:-1}
+.pinned::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--surf),var(--cream2));z-index:-1}
 .art{position:relative;isolation:isolate;aspect-ratio:1659/948;width:var(--art-w,100%);flex:none;container-type:inline-size}
 .decor,.curtain,.foreground{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block;pointer-events:none}
 .decor{z-index:1;filter:brightness(.62) saturate(.88)}
@@ -338,7 +338,7 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
 /* fondu vers le crème des dates, pour adoucir la séparation (assez court pour laisser le crédit lisible) */
 /* fondus en haut et en bas du dessin, qui se pose sur le crème (le crédit reste lisible) */
 .art::before,.art::after{content:"";position:absolute;left:0;right:0;height:clamp(28px,6%,64px);z-index:7;pointer-events:none}
-.art::before{top:0;background:linear-gradient(to top,transparent,var(--cream))}
+.art::before{top:0;background:linear-gradient(to top,transparent,var(--surf))}
 .art::after{bottom:0;background:linear-gradient(to bottom,transparent,var(--cream2))}
 :root[data-scene=static] .art::before,:root[data-scene=static] .art::after{display:none}
 /* fondu blanc en haut, sous le menu */
