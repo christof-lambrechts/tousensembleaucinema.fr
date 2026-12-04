@@ -142,7 +142,7 @@ summary::after{content:"";position:absolute;right:20px;top:50%;transform:transla
 details[open] summary::after{background-size:12px 3px,3px 0,auto}
 details p{margin:0;padding:0 20px 18px}
 .pro{margin-top:26px;background:var(--mag);color:#fff;border-radius:var(--r);padding:24px}
-.pro h3{margin:0 0 6px;font-size:24px}.pro p{margin:0 0 14px}
+.pro h3{margin:0 0 6px;font-size:24px}.pro p{margin:0 0 14px}.pro .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 /* partners */
 .part{padding:clamp(40px,6vw,80px) 0;background:var(--bg)}
 .part h3{font-size:18px;color:var(--brand);margin:34px 0 12px}
@@ -426,6 +426,31 @@ body.cinep .sequence,body.cinep .static-title,body.cinep .when,body.cinep .why,b
 .scroll-cue svg{animation:descends 1.4s ease-in-out infinite}
 @keyframes descends{0%,100%{translate:0 -3px;opacity:.7}50%{translate:0 5px;opacity:1}}
 :root[data-scene=static] .scroll-cue,:root[data-scene=mob] .scroll-cue{display:none}
+
+/* Page « Vous êtes un cinéma » */
+body.prop .sequence,body.prop .static-title,body.prop .when,body.prop .why,body.prop .films,body.prop .faq,body.prop .find{display:none}
+.propage{background:var(--cream);padding-bottom:clamp(36px,5vw,64px)}
+.phead{background:var(--band);color:#fff;padding:clamp(24px,4vw,48px) 0;margin-bottom:clamp(28px,4vw,44px)}
+.phead .back{margin:0 0 14px}.phead .back .lnk{color:#fff}
+.phead h1{font:400 clamp(36px,5vw,60px)/1.02 Anton,sans-serif;text-transform:uppercase;margin:0 0 12px;text-shadow:3px 3px 0 var(--mag)}
+.phead h1 span{color:#fece00}
+.plead{font-size:clamp(18px,2vw,21px);margin:0 0 6px;max-width:60ch}
+.pdead{margin:0 0 18px;color:#fece00}
+.psteps{list-style:none;padding:0;margin:0 0 clamp(28px,4vw,44px);display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));counter-reset:e}
+.psteps li{counter-increment:e;background:var(--surf);border-radius:var(--r);padding:20px 22px 20px 70px;position:relative;box-shadow:0 2px 0 var(--line)}
+.psteps li::before{content:counter(e);position:absolute;left:20px;top:18px;width:36px;height:36px;border-radius:50%;background:var(--yel);color:#1e3d83;font:400 22px/36px Anton,sans-serif;text-align:center}
+.psteps b{display:block;color:var(--brand);font-size:19px;margin-bottom:4px}
+.pfilms{list-style:none;padding:0;margin:0 0 clamp(28px,4vw,44px);display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.pfilms li{position:relative;background:var(--surf);border-radius:var(--r);padding:10px;box-shadow:0 2px 0 var(--line)}
+.pfilms img,.pfilms .aff{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;display:block}
+.pfilms a{display:block;margin-top:8px;font-weight:700;color:var(--brand);text-decoration:none;line-height:1.25}
+.pfilms a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.pfilms li:hover a,.pfilms a:focus-visible{text-decoration:underline}
+.pcta{background:var(--mag);color:#fff;border-radius:var(--r);padding:clamp(22px,3vw,36px)}
+.pcta h2{color:#fff;margin:0 0 8px;text-shadow:none}
+.pcta p{margin:0 0 16px;max-width:70ch}
+.pbtns{display:flex;flex-wrap:wrap;gap:12px;margin:0!important}
+.pcta .btn.ghost,.phead .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 </style>
 </head>
 <body>
@@ -524,6 +549,31 @@ body.cinep .sequence,body.cinep .static-title,body.cinep .when,body.cinep .why,b
     </div>
   </div>
 </section>
+<section class="propage" id="propage" hidden aria-labelledby="pTitre">
+  <div class="phead"><div class="wrap">
+    <p class="back"><a class="lnk" href="/">← Accueil</a></p>
+    <h1 id="pTitre">Vous êtes un cinéma ?<br><span>Comment participer</span></h1>
+    <p class="plead" data-falc="Votre cinéma peut participer. C'est simple.">Le principe est simple et accessible à tous les cinémas.</p>
+    <p class="pdead"><strong>Inscriptions jusqu’au 15 décembre</strong></p>
+    <a class="btn" href="https://forms.gle/mCxdTQwRcZbGMxqHA" target="_blank" rel="noopener">Inscrire mon cinéma<span class="vh"> (formulaire, nouvel onglet)</span> ↗</a>
+  </div></div>
+  <div class="wrap">
+    <ol class="psteps">
+      <li><b>Une séance les 9 ou 10 janvier 2027</b><span data-falc="Vous choisissez le jour : samedi 9 ou dimanche 10 janvier. Vous choisissez l'heure.">Au jour et à l’horaire de votre choix.</span></li>
+      <li><b>Un tarif unique de 5 € pour tous</b><span data-falc="La place coûte 5 euros pour tout le monde.">Le même prix pour chaque spectateur, avec ou sans handicap.</span></li>
+      <li><b>Un film parmi 5</b><span data-falc="Vous choisissez 1 film. Il y a 5 films au choix.">À choisir parmi les 5 films plébiscités par le réseau Ciné Relax.</span></li>
+      <li><b>Une séance accessible et bienveillante</b><span data-falc="Le film a des sous-titres et l'audiodescription. La salle est accessible. Il n'y a pas de publicité. Chacun peut réagir comme il veut.">Le film est proposé en version accessible (sous-titres SME, audiodescription), dans une salle accessible, avec des codes assouplis, sans publicité ni bande-annonce, dans une ambiance bienveillante où chacun peut vivre ses émotions librement, sans crainte du regard de l’autre.</span></li>
+      <li><b>Un webinaire de préparation</b><span data-falc="Une réunion en ligne le jeudi 10 décembre, de 11 h à 12 h. On vous explique tout. Le lien est dans le formulaire.">Le jeudi 10 décembre, de 11 h à 12 h, pour vous présenter les modalités pratiques de l’opération et répondre à toutes vos questions. Le lien d’inscription se trouve dans le formulaire de participation.</span></li>
+    </ol>
+    <h2 id="pFilmsT">Les 5 films au choix</h2>
+    <ul class="pfilms" id="pFilms" aria-labelledby="pFilmsT"></ul>
+    <div class="pcta">
+      <h2>Prêts à rejoindre l’aventure ?</h2>
+      <p data-falc="Pour participer, remplissez le formulaire. Écrivez le film, le jour et l'heure de votre séance.">Pour confirmer votre participation, merci de remplir le formulaire d’inscription en précisant notamment le film choisi, la date et l’horaire de votre séance.</p>
+      <p class="pbtns"><a class="btn" href="https://forms.gle/mCxdTQwRcZbGMxqHA" target="_blank" rel="noopener">Remplir le formulaire d’inscription<span class="vh"> (nouvel onglet)</span> ↗</a><a class="btn ghost" href="mailto:tousensemble@culture-relax.org">Une question ? Écrire à l’équipe</a></p>
+    </div>
+  </div>
+</section>
 
 <section class="find" id="seances" tabindex="-1" aria-labelledby="t-seances">
   <div class="wrap">
@@ -589,7 +639,7 @@ body.cinep .sequence,body.cinep .static-title,body.cinep .when,body.cinep .why,b
     <details><summary>Comment réserver ma place ?</summary><p data-falc="Trouvez un cinéma sur cette page. Cliquez sur le bouton Réserver. Vous allez sur le site du cinéma.">Trouvez votre séance ci-dessus, puis cliquez sur « Réserver sur le site du cinéma ». La réservation et le paiement se font auprès du cinéma.</p></details>
     <details><summary>Qu'est-ce qui change par rapport à une séance habituelle ?</summary><p data-falc="Le son est moins fort. La lumière s'éteint doucement. Il n'y a pas de publicité. Vous pouvez bouger et faire du bruit.">Son modéré, lumière éteinte progressivement, aucune publicité ni bande-annonce, et un accueil attentif. Les spectateurs peuvent réagir, se lever ou sortir sans gêne.</p></details>
     <details><summary>Qu'est-ce que Culture Relax ?</summary><p data-falc="Culture Relax est une association. Elle aide les personnes handicapées à aller au cinéma et au spectacle.">Depuis 2005, l'association Culture Relax rend accessibles des séances de cinéma et de spectacle ordinaires aux personnes dont le handicap les exclut habituellement des lieux culturels (autisme, polyhandicap, handicap intellectuel ou psychique, maladie d'Alzheimer…). Les séances Ciné Relax ont lieu toute l'année : retrouvez-les sur <a href="https://culture-relax.org">culture-relax.org</a>.</p></details>
-    <div class="pro"><h3>Vous êtes un cinéma ?</h3><p>Vous avez jusqu’au 15 décembre pour rejoindre la 2ᵉ édition : une séance à programmer le week-end des 9 et 10 janvier, un kit de communication et un webinaire de préparation pour vos équipes. Écrivez à l'équipe : <strong>tousensemble@culture-relax.org</strong></p><a class="btn" href="mailto:tousensemble@culture-relax.org">Contacter l'équipe</a></div>
+    <div class="pro"><h3>Vous êtes un cinéma ?</h3><p>Vous avez jusqu’au 15 décembre pour rejoindre la 2ᵉ édition : une séance à programmer le week-end des 9 et 10 janvier, un kit de communication et un webinaire de préparation pour vos équipes. Écrivez à l'équipe : <strong>tousensemble@culture-relax.org</strong></p><p class="pbtns"><a class="btn" href="/vous-etes-un-cinema">Comment participer ?</a><a class="btn ghost" href="mailto:tousensemble@culture-relax.org">Contacter l'équipe</a></p></div>
   </div>
 </section>
 
@@ -611,7 +661,7 @@ body.cinep .sequence,body.cinep .static-title,body.cinep .when,body.cinep .why,b
 
 <footer><div class="wrap">
   <p>* Tarif unique de 5 € pour toutes les séances « Tous Ensemble au Cinéma avec Culture Relax » du samedi 9 au dimanche 10 janvier 2027 inclus. Offre non cumulable avec d'autres avantages tarifaires.</p>
-  <div class="row"><span>Une opération organisée par <a href="https://culture-relax.org">Culture Relax</a></span><span>#tousensembleaucinema</span><span>Illustration © Marie Charlemagne</span></div>
+  <div class="row"><span>Une opération organisée par <a href="https://culture-relax.org">Culture Relax</a></span><a href="/vous-etes-un-cinema">Vous êtes un cinéma ?</a><span>#tousensembleaucinema</span><span>Illustration © Marie Charlemagne</span></div>
 </div></footer>
 
 <!-- FILMS de la sélection. Les cinémas et séances sont lus en direct dans l'article Culture Relax via /api/seances -->
@@ -779,6 +829,11 @@ function boot(list){CIN=list;st.load='ok';
  const P=new URLSearchParams(location.search);if(P.get('q')){st.q=P.get('q');$('#q').value=st.q}if(P.get('film')){st.film=P.get('film');$('#film').value=st.film}if(P.get('region')){st.region=P.get('region');$('#region').value=st.region}if(P.get('jour')){st.day=P.get('jour');$$('[data-day]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.day===st.day))}
  update(!!st.region);if(CINE)cinePage()}
 
+
+// Page « Vous êtes un cinéma » : /vous-etes-un-cinema
+const PRO=/^\/vous-etes-un-cinema\/?$/.test(location.pathname);
+if(PRO){document.body.classList.add('prop');$('#propage').hidden=false;document.title='Vous êtes un cinéma ? Comment participer · Tous Ensemble au Cinéma';
+ $('#pFilms').innerHTML=FILMS.map(f=>`<li>${poster(f,'aff')}<a href="/film/${esc(f.page)}">${esc(f.titre)}</a></li>`).join('')}
 // Page cinéma : /cinema/<nom-ville>
 const CINE=(location.pathname.match(/^\/cinema\/([a-z0-9-]+)/)||[])[1]||null;
 function cinePage(){const c=CIN.find(x=>cslug(x)===CINE);

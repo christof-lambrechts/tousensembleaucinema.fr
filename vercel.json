@@ -1,1 +1,1 @@
-{"rewrites": [{"source": "/seances", "destination": "/index.html"}, {"source": "/film/:slug", "destination": "/index.html"}, {"source": "/cinema/:slug", "destination": "/index.html"}]}
+{"rewrites": [{"source": "/seances", "destination": "/index.html"}, {"source": "/film/:slug", "destination": "/index.html"}, {"source": "/cinema/:slug", "destination": "/index.html"}, {"source": "/vous-etes-un-cinema", "destination": "/index.html"}]}
