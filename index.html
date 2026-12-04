@@ -42,6 +42,7 @@ header .wrap.hd{max-width:none;padding:0 clamp(16px,2.2vw,32px)}
 .falc{min-height:40px;border:2px solid var(--navy);background:var(--surf);border-radius:999px;padding:4px 14px;font:600 15px Outfit,sans-serif;color:var(--brand);cursor:pointer}
 .falc[aria-pressed=true]{background:var(--navy);color:#fff}
 @media(max-width:520px){.hd .home img{height:46px}}
+@media(max-width:1120px){.hd nav a:not(.btn){font-size:15px}}
 @media(max-width:900px){.hd nav a:not(.btn){display:none}}
 @media(max-width:760px){.hd nav a.btn{display:inline-flex;min-height:40px;padding:6px 14px;font-size:15px}}
 /* hero */
@@ -458,7 +459,7 @@ body.prop .sequence,body.prop .static-title,body.prop .when,body.prop .why,body.
 <header><div class="wrap hd">
   <a class="home" href="/"><img src="/assets/scene/logo-teac.svg" alt="Tous Ensemble au Cinéma avec Culture Relax, accueil" width="72" height="56"></a>
   <nav aria-label="Navigation principale">
-    <a href="/#principe">Le principe</a><a href="/#films">Les films</a><a href="/#partenaires">Partenaires</a><a href="/#faq">Questions</a>
+    <a href="/#principe">Le principe</a><a href="/#films">Les films</a><a href="/#partenaires">Partenaires</a><a href="/#faq">Questions</a><a href="/vous-etes-un-cinema">Vous êtes un cinéma ?</a>
     <div class="affw"><button type="button" class="affbtn" id="affBtn" aria-expanded="false" aria-controls="affP"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span>Affichage et FALC</span></button>
     <div class="affp" id="affP" role="dialog" aria-labelledby="affT" hidden>
       <button type="button" class="affclose" id="affX" aria-label="Fermer le panneau Affichage">×</button>
