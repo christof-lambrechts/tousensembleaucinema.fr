@@ -136,5 +136,8 @@
  "*cinenacre|douvres la d": "https://cinenacre.com",
  "*le celtic|brest": "https://cgrcinemas.fr/horaire-film/p0151-cgr-brest-le-celtic",
  "*cinema le club regie m|la roche cha": "https://larochechalais.fr/mairie/services/cinema",
- "*cinema le bretagne|guichen": "https://cinebretagne.fr"
+ "*cinema le bretagne|guichen": "https://cinebretagne.fr",
+ "*ugc bercy|paris": "https://www.ugc.fr/cinema.html?id=12",
+ "*ugc gobelins|paris": "https://www.ugc.fr/cinema.html?id=5",
+ "*megarama|annecy": "https://annecy.megarama.fr/"
 }
