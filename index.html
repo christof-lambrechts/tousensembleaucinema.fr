@@ -333,13 +333,14 @@ body.filmp .sequence,body.filmp .static-title,body.filmp .when,body.filmp .why,b
 .static-title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
 .when:focus{outline:none}
 :root[data-scene=static] .run-space{display:none}:root[data-scene=static] .pin-all{position:static}
-:root[data-scene=anim] .pinned{justify-content:flex-start;padding-top:var(--art-pad,0)}
+
 :root[data-scene=static] .pinned{height:auto}
 :root[data-scene=static] .art{width:100%}
 :root[data-scene=static] .slogan{display:none}
 /* fondu vers le crème des dates, pour adoucir la séparation (assez court pour laisser le crédit lisible) */
 /* fondus en haut et en bas du dessin, qui se pose sur le crème (le crédit reste lisible) */
-.art::before,.art::after{content:"";position:absolute;left:0;right:0;height:clamp(28px,6%,64px);z-index:7;pointer-events:none}
+/* fondus retirés : bords nets */
+.art::before,.art::after{display:none;content:"";position:absolute;left:0;right:0;height:clamp(28px,6%,64px);z-index:7;pointer-events:none}
 .art::before{top:0;background:linear-gradient(to top,transparent,var(--surf))}
 .art::after{bottom:0;background:linear-gradient(to bottom,transparent,var(--cream2))}
 :root[data-scene=static] .art::before,:root[data-scene=static] .art::after{display:none}
@@ -907,7 +908,7 @@ update(false);
   const artW=Math.max(Math.min(W/0.88,avail*1.75),Math.min(W,avail*1.75));
   // la scène prend la hauteur du dessin (pas de marges au-dessus ni en dessous)
   // grand écran : la scène occupe toute la hauteur sous le menu le temps de l'ouverture (rien d'autre à l'écran), le dessin centré sur le crème
-  const scene=innerWidth>=700?avail:Math.min(avail,artW/1.75);
+  const scene=Math.min(avail,artW/1.75);
   R0.style.setProperty('--art-w',artW+'px');
   // dessin remonté : un quart seulement de l'espace libre au-dessus, le reste en dessous
   R0.style.setProperty('--art-pad',Math.max(0,(avail-artW/1.75)*.22)+'px');
