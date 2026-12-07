@@ -5,6 +5,8 @@
 // cinémas placés sur la carte grâce à la base officielle des communes (geo.api.gouv.fr).
 // Mise en cache 10 minutes par Vercel : une modification de l'article apparaît sur la page dans ce délai.
 const LIENS = require('../data/liens.json');
+// Liens par début de nom et de ville (clés qui commencent par « * »)
+const PREFIXES = Object.entries(LIENS).filter(([k, v]) => k.startsWith('*') && typeof v === 'string').map(([k, url]) => { const [n, v] = k.slice(1).split('|'); return { n, v, url }; });
 
 const SLUG = 'tous-ensemble-au-cinema-revient-les-9-et-10-janvier-2027-pour-sa-deuxieme-edition';
 const STRAPI = process.env.STRAPI_URL || 'https://strapi.culture-relax.org';
@@ -155,6 +157,11 @@ module.exports = async (req, res) => {
       // Fiche complémentaire du cinéma (data/liens.json) : un lien, ou { url, lat, lng } pour le placer précisément
       let fiche = LIENS[norm(c.nom) + '|' + norm(c.ville)] || LIENS[norm(c.nom) + '|' + norm(c.villeSource)] || null;
       if (typeof fiche === 'string') fiche = { url: fiche };
+      if (!fiche || !fiche.url) {
+        const nn = norm(c.nom), vv = norm(c.ville), vs = norm(c.villeSource);
+        const p = PREFIXES.find(x => nn.startsWith(x.n) && (vv.startsWith(x.v) || vs.startsWith(x.v)));
+        if (p) fiche = Object.assign({}, fiche || {}, { url: p.url });
+      }
       // Lien du cinéma : colonne « site » du tableau, sinon data/liens.json
       const site = /^https?:\/\//i.test(c.site || '') ? c.site : (c.site && /\./.test(c.site) ? 'https://' + c.site.replace(/^\/+/, '') : '');
       c.url = site || (fiche && fiche.url) || null;
