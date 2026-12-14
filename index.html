@@ -661,7 +661,7 @@ body.full .ba,body.filmp .ba,body.cinep .ba,body.prop .ba{display:none}
         <span class="ba-icon" aria-hidden="true"><svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="31" fill="#fece00"/><path d="M26 20l18 12-18 12z" fill="#1e3d83"/></svg></span>
       </button>
     </div>
-    <p class="ba-note">La vidéo est hébergée par YouTube : elle ne se charge qu’au clic. <a href="https://youtu.be/G3NcJxqECUI" target="_blank" rel="noopener">Voir sur YouTube<span class="vh"> (nouvel onglet)</span> ↗</a></p>
+    <p class="ba-note">La vidéo est hébergée par YouTube : elle ne se charge qu’au clic. Si elle ne démarre pas, <a href="https://youtu.be/G3NcJxqECUI" target="_blank" rel="noopener">regardez-la sur YouTube<span class="vh"> (nouvel onglet)</span> ↗</a></p>
   </div>
 </section>
 
@@ -905,8 +905,8 @@ update(false);
 }
 
 
-/* Bande-annonce : lecteur YouTube (sans cookies) chargé au clic */
-(()=>{const b=document.getElementById('baPlay');if(!b)return;b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/G3NcJxqECUI?autoplay=1&rel=0&cc_load_policy=1&hl=fr';f.title='Bande-annonce de Tous Ensemble au Cinéma';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;const p=document.getElementById('baPlayer');p.replaceChildren(f);f.focus()})})();
+/* Bande-annonce : lecteur YouTube chargé au clic (le mode sans cookies déclenche parfois une demande de connexion) */
+(()=>{const b=document.getElementById('baPlay');if(!b)return;b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube.com/embed/G3NcJxqECUI?autoplay=1&rel=0&cc_load_policy=1&hl=fr&playsinline=1&origin='+encodeURIComponent(location.origin);f.referrerPolicy='strict-origin-when-cross-origin';f.title='Bande-annonce de Tous Ensemble au Cinéma';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;const p=document.getElementById('baPlayer');p.replaceChildren(f);f.focus()})})();
 /* ombre du menu au défilement */
 (()=>{const hd=document.querySelector('header');const f=()=>hd.classList.toggle('ombre',scrollY>4);addEventListener('scroll',f,{passive:true});f()})();
 /* ===== Micro-interactions : apparition au défilement, compteurs ===== */
