@@ -458,6 +458,24 @@ body.prop .sequence,body.prop .static-title,body.prop .when,body.prop .why,body.
 .logos li{position:relative}.logos li a{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
 .logos li a::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .logos li:has(a):hover{border-color:var(--brand)}.logos li a:focus-visible{outline:none}.logos li:has(a:focus-visible){outline:4px solid var(--yel);outline-offset:3px}
+
+/* Bandeau bande-annonce de l'événement (YouTube chargé seulement au clic) */
+.ba{background:var(--mag);color:#fff;padding:clamp(40px,6vw,80px) 0}
+.ba .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(20px,4vw,48px);align-items:center}
+.ba-kick{margin:0 0 6px;font-weight:800;color:#fece00;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.ba h2{color:#fff;margin:0 0 12px;text-shadow:3px 3px 0 #1e3d83}
+.ba-txt p{margin:0;font-size:18px;max-width:40ch}
+.ba-player{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:6px solid #fece00;box-shadow:0 18px 40px -18px #0008;background:#000}
+.ba-play{all:unset;position:absolute;inset:0;cursor:pointer;display:block}
+.ba-play img{width:100%;height:100%;object-fit:cover;display:block;transition:scale .4s ease,filter .3s}
+.ba-play:hover img{scale:1.03;filter:brightness(.85)}
+.ba-icon{position:absolute;left:50%;top:50%;translate:-50% -50%;filter:drop-shadow(0 6px 14px #0007);transition:scale .2s}
+.ba-play:hover .ba-icon{scale:1.1}
+.ba-play:focus-visible{outline:4px solid #fff;outline-offset:-10px}
+.ba-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ba-note{grid-column:1/-1;margin:0;font-size:14px;opacity:.95}.ba-note a{color:#fff;font-weight:700}
+@media(max-width:820px){.ba .wrap{grid-template-columns:1fr}}
+body.full .ba,body.filmp .ba,body.cinep .ba,body.prop .ba{display:none}
 </style>
 </head>
 <body>
@@ -627,6 +645,23 @@ body.prop .sequence,body.prop .static-title,body.prop .when,body.prop .why,body.
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#fece00"/><path class="ic-coeur" d="M24 35s-11-6.5-11-14a6 6 0 0 1 11-3.3A6 6 0 0 1 35 21c0 7.5-11 14-11 14z" fill="#bf1a83"/></svg><b>Accueil bienveillant</b><span data-falc="Vous pouvez rire, parler, bouger. Personne ne vous juge.">Rire, réagir, bouger : chacun vit ses émotions comme il est.</span></li>
     </ul>
     <div class="natl"><strong>9 et 10 janvier</strong><p data-falc="Chaque cinéma choisit son jour et son heure : le samedi ou le dimanche.">Chaque cinéma participant propose sa séance le samedi 9 ou le dimanche 10 janvier, à l'horaire de son choix. Retrouvez le jour et l'heure dans la recherche ci-dessus.</p><a class="btn" href="#seances">Trouver votre séance →</a></div>
+  </div>
+</section>
+
+<section class="ba" id="bande-annonce" aria-labelledby="t-ba">
+  <div class="wrap">
+    <div class="ba-txt">
+      <p class="ba-kick">En images</p>
+      <h2 id="t-ba">La bande-annonce de l’événement</h2>
+      <p data-falc="Regardez la vidéo de Tous Ensemble au Cinéma.">Deux jours, des cinémas partout en France, et une même envie : partager le cinéma tous ensemble.</p>
+    </div>
+    <div class="ba-player" id="baPlayer">
+      <button type="button" class="ba-play" id="baPlay" aria-label="Lire la bande-annonce de Tous Ensemble au Cinéma (vidéo YouTube)">
+        <img src="https://i.ytimg.com/vi/G3NcJxqECUI/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/G3NcJxqECUI/hqdefault.jpg'">
+        <span class="ba-icon" aria-hidden="true"><svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="31" fill="#fece00"/><path d="M26 20l18 12-18 12z" fill="#1e3d83"/></svg></span>
+      </button>
+    </div>
+    <p class="ba-note">La vidéo est hébergée par YouTube : elle ne se charge qu’au clic. <a href="https://youtu.be/G3NcJxqECUI" target="_blank" rel="noopener">Voir sur YouTube<span class="vh"> (nouvel onglet)</span> ↗</a></p>
   </div>
 </section>
 
@@ -870,6 +905,8 @@ update(false);
 }
 
 
+/* Bande-annonce : lecteur YouTube (sans cookies) chargé au clic */
+(()=>{const b=document.getElementById('baPlay');if(!b)return;b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/G3NcJxqECUI?autoplay=1&rel=0&cc_load_policy=1&hl=fr';f.title='Bande-annonce de Tous Ensemble au Cinéma';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;const p=document.getElementById('baPlayer');p.replaceChildren(f);f.focus()})})();
 /* ombre du menu au défilement */
 (()=>{const hd=document.querySelector('header');const f=()=>hd.classList.toggle('ombre',scrollY>4);addEventListener('scroll',f,{passive:true});f()})();
 /* ===== Micro-interactions : apparition au défilement, compteurs ===== */
