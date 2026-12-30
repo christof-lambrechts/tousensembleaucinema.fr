@@ -6,6 +6,26 @@
 // Mise en cache 10 minutes par Vercel : une modification de l'article apparaît sur la page dans ce délai.
 const LIENS = require('../data/liens.json');
 // Liens par début de nom et de ville (clés qui commencent par « * »)
+// Sites officiels vérifiés par Culture Relax (TEAC_2027_URL_cinemas.xlsx) : prioritaires
+const SITES = require('../data/sites-cinemas.json');
+const MOTS_VIDES = new Set(['cinema', 'cine', 'cinemas', 'le', 'la', 'les', 'l', 'de', 'du', 'des', 'd', 'et', 'salle', 'espace', 'theatre', 'my']);
+const motsNom = s => norm(s).replace(/[^a-z0-9 ]+/g, ' ').split(' ').filter(w => w && !MOTS_VIDES.has(w));
+function siteOfficiel(c) {
+  const cp = c.cpSource || c.cp || '', vv = norm(c.ville), vs = norm(c.villeSource);
+  const cands = SITES.filter(x => (cp && x.cp === cp) || norm(x.ville) === vv || norm(x.ville) === vs);
+  if (!cands.length) return null;
+  const a = new Set(motsNom(c.nom));
+  let best = null, score = 0;
+  for (const x of cands) {
+    const b = motsNom(x.nom), commun = b.filter(w => a.has(w) || [...a].some(y => y.length > 3 && (y.startsWith(w) || w.startsWith(y)))).length;
+    const sc = commun / Math.max(1, Math.min(a.size, b.length));
+    if (sc > score) { score = sc; best = x; }
+  }
+  if (best && score >= 0.5) return best.url;
+  // un seul cinéma inscrit avec ce code postal : c'est lui
+  const memeCp = cp ? cands.filter(x => x.cp === cp) : [];
+  return memeCp.length === 1 ? memeCp[0].url : null;
+}
 const PREFIXES = Object.entries(LIENS).filter(([k, v]) => k.startsWith('*') && typeof v === 'string').map(([k, url]) => { const [n, v] = k.slice(1).split('|'); return { n, v, url }; });
 
 const SLUG = 'tous-ensemble-au-cinema-revient-les-9-et-10-janvier-2027-pour-sa-deuxieme-edition';
@@ -164,7 +184,7 @@ module.exports = async (req, res) => {
       }
       // Lien du cinéma : colonne « site » du tableau, sinon data/liens.json
       const site = /^https?:\/\//i.test(c.site || '') ? c.site : (c.site && /\./.test(c.site) ? 'https://' + c.site.replace(/^\/+/, '') : '');
-      c.url = site || (fiche && fiche.url) || null;
+      c.url = site || siteOfficiel(c) || (fiche && fiche.url) || null;
       if (fiche && fiche.lat != null) { c.lat = fiche.lat; c.lng = fiche.lng; }
       const ordre = s => (s.jour === 'sam' ? '0' : '1') + s.heure;
       c.seances.sort((a, b) => ordre(a).localeCompare(ordre(b)));

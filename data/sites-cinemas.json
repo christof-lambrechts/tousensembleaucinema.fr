@@ -1,0 +1,1676 @@
+[
+ {
+  "nom": "Cinéma L'Hermine",
+  "cp": "56370",
+  "ville": "Sarzeau",
+  "url": "https://www.sarzeau.fr/cinema/"
+ },
+ {
+  "nom": "Multiplexe Ciné Quai",
+  "cp": "52100",
+  "ville": "Saint-Dizier",
+  "url": "https://www.cinequai.fr/"
+ },
+ {
+  "nom": "Cinejade",
+  "cp": "44250",
+  "ville": "Saint-Brévin",
+  "url": "https://www.saint-brevin.fr/cinema-cinejade/"
+ },
+ {
+  "nom": "Studio 53",
+  "cp": "24750",
+  "ville": "Boulazac",
+  "url": "https://achat.cinepassion-dordogne.com/boulazac/reserver/F606772/D1799503200/VF/252834/"
+ },
+ {
+  "nom": "CinéLaon",
+  "cp": "02000",
+  "ville": "Laon",
+  "url": "https://www.cinelaon.fr/"
+ },
+ {
+  "nom": "Cinémobile - Dun-sur-Auron",
+  "cp": "18130",
+  "ville": "Dun-sur-Auron",
+  "url": "https://ciclic.fr/cinemobile"
+ },
+ {
+  "nom": "Cinémobile - Beauce-la-Romaine",
+  "cp": "41240",
+  "ville": "Beauce-la-Romaine",
+  "url": "https://ciclic.fr/cinemobile"
+ },
+ {
+  "nom": "Cin'étoile",
+  "cp": "42380",
+  "ville": "Saint-Bonnet-le-Château",
+  "url": "https://www.cinetoile-42.fr/"
+ },
+ {
+  "nom": "Le Balzac",
+  "cp": "37110",
+  "ville": "Château-Renault",
+  "url": "https://www.lebalzac.fr/"
+ },
+ {
+  "nom": "Cinéma Jean-Claude Carrière",
+  "cp": "34600",
+  "ville": "Bédarieux",
+  "url": "https://cinema-bedarieux.com/"
+ },
+ {
+  "nom": "Cinéma Théâtre de l'Avre",
+  "cp": "80700",
+  "ville": "Roye",
+  "url": "https://www.grandroye.fr/1-presentation/124-cinemas.html"
+ },
+ {
+  "nom": "Espace culturel Robert Hossein",
+  "cp": "59660",
+  "ville": "Merville",
+  "url": "https://culturemerville.fr/FR/40/cinema-espace-culturel-robert-hossein-merville.html"
+ },
+ {
+  "nom": "Ciné Galaure",
+  "cp": "26240",
+  "ville": "Saint Vallier",
+  "url": "https://www.cinegalaure.fr/"
+ },
+ {
+  "nom": "Cinéma Le Club",
+  "cp": "24490",
+  "ville": "La Roche-Chalais",
+  "url": "https://www.cinepassion-dordogne.com/nos-cinemas/p1414-cinema-le-club/"
+ },
+ {
+  "nom": "Le N3",
+  "cp": "41600",
+  "ville": "Lamotte-Beuvron",
+  "url": "https://www.lamotte-beuvron.fr/mes-loisirs-et-sorties/cinema/"
+ },
+ {
+  "nom": "Cinéma René Fallet",
+  "cp": "03290",
+  "ville": "Dompierre-sur-Besbre",
+  "url": "https://www.cinemarenefallet.fr/"
+ },
+ {
+  "nom": "Le Majestic",
+  "cp": "86500",
+  "ville": "Montmorillon",
+  "url": "https://cinemajestic-montmorillon.fr/"
+ },
+ {
+  "nom": "Grand Club",
+  "cp": "45500",
+  "ville": "Gien",
+  "url": "https://www.cinemagien.fr/"
+ },
+ {
+  "nom": "CGR Paris Lilas",
+  "cp": "75020",
+  "ville": "Paris",
+  "url": "https://www.cgrcinemas.fr/cinema/w7519-cgr-paris-lilas/"
+ },
+ {
+  "nom": "CGR Rodez",
+  "cp": "12000",
+  "ville": "Rodez",
+  "url": "https://www.cgrcinemas.fr/cinema/w1200-cgr-rodez/"
+ },
+ {
+  "nom": "CGR Nîmes",
+  "cp": "30000",
+  "ville": "Nîmes",
+  "url": "https://www.cgrcinemas.fr/cinema/p3000-cgr-nimes/"
+ },
+ {
+  "nom": "CGR Lescar",
+  "cp": "64230",
+  "ville": "Lescar",
+  "url": "https://www.cgrcinemas.fr/cinema/w6423-cgr-lescar-pau/"
+ },
+ {
+  "nom": "CGR Bourges",
+  "cp": "18000",
+  "ville": "Bourges",
+  "url": "https://www.cgrcinemas.fr/cinema/p0925-cgr-bourges/"
+ },
+ {
+  "nom": "CGR Rivesaltes",
+  "cp": "66600",
+  "ville": "Rivesaltes",
+  "url": "https://www.cgrcinemas.fr/cinema/p0761-cgr-rivesaltes/"
+ },
+ {
+  "nom": "CGR Clermont-Ferrand Les Ambiances",
+  "cp": "63000",
+  "ville": "Clermont-Ferrand",
+  "url": "https://www.cgrcinemas.fr/cinema/p0146-cgr-clermont-ferrand-les-ambiances/"
+ },
+ {
+  "nom": "CGR Tarnos",
+  "cp": "40220",
+  "ville": "Tarnos",
+  "url": "https://www.cgrcinemas.fr/cinema/p0995-cgr-tarnos-bayonne/"
+ },
+ {
+  "nom": "CGR Troyes",
+  "cp": "10000",
+  "ville": "Troyes",
+  "url": "https://www.cgrcinemas.fr/cinema/p0983-cgr-troyes/"
+ },
+ {
+  "nom": "CGR Clermont-Ferrand Le Paris",
+  "cp": "63000",
+  "ville": "Clermont-Ferrand",
+  "url": "https://www.cgrcinemas.fr/cinema/w6300-cgr-clermont-ferrand-le-paris/"
+ },
+ {
+  "nom": "CGR Vitrolles",
+  "cp": "13127",
+  "ville": "Vitrolles",
+  "url": "https://www.cgrcinemas.fr/cinema/w1312-cgr-vitrolles/"
+ },
+ {
+  "nom": "CGR Saint Quentin",
+  "cp": "02100",
+  "ville": "Saint Quentin",
+  "url": "https://www.cgrcinemas.fr/cinema/p0798-cgr-saint-quentin/"
+ },
+ {
+  "nom": "CGR Pau Université",
+  "cp": "64000",
+  "ville": "Pau",
+  "url": "https://www.cgrcinemas.fr/horaire-film/?theater=P0629"
+ },
+ {
+  "nom": "CGR Cholet Arcades Rougé",
+  "cp": "49300",
+  "ville": "Cholet",
+  "url": "https://www.cgrcinemas.fr/cinema/w4930-cgr-cholet-arcades-rouge/"
+ },
+ {
+  "nom": "CGR Villefranche-sur-Saône",
+  "cp": "69400",
+  "ville": "Villefranche-sur-Saône",
+  "url": "https://www.cgrcinemas.fr/cinema/p6940-cgr-villefranche-sur-saone/"
+ },
+ {
+  "nom": "CGR Pau Saint Louis",
+  "cp": "64000",
+  "ville": "Pau",
+  "url": "https://www.cgrcinemas.fr/cinema/p0198-cgr-pau-saint-louis/"
+ },
+ {
+  "nom": "Cinéma Ti Hanok",
+  "cp": "56400",
+  "ville": "Auray",
+  "url": "https://cinematihanok.bzh/"
+ },
+ {
+  "nom": "MJC Ciné 113",
+  "cp": "31320",
+  "ville": "Castanet-Tolosan",
+  "url": "https://www.mjc-castanet-tolosan.fr/cinema-cine-113/"
+ },
+ {
+  "nom": "Néopolis",
+  "cp": "88300",
+  "ville": "Neufchâteau",
+  "url": "https://www.neopolis-cinema.fr/"
+ },
+ {
+  "nom": "Cinéma Arvor",
+  "cp": "35000",
+  "ville": "Rennes",
+  "url": "https://www.cinema-arvor.fr/"
+ },
+ {
+  "nom": "Ciné-TNB",
+  "cp": "35000",
+  "ville": "Rennes",
+  "url": "https://www.t-n-b.fr/programmation?subsections=cinema"
+ },
+ {
+  "nom": "Cinéma Le Clair",
+  "cp": "24800",
+  "ville": "Thiviers",
+  "url": "https://www.cinepassion-dordogne.com/nos-cinemas/p6275-cinema-le-clair/"
+ },
+ {
+  "nom": "Cinéma Abel Gance",
+  "cp": "92400",
+  "ville": "Courbevoie",
+  "url": "https://www.ville-courbevoie.fr/185/cinema-abel-gance.htm"
+ },
+ {
+  "nom": "CinéMassy",
+  "cp": "91300",
+  "ville": "Massy",
+  "url": "https://cinemassy.com/"
+ },
+ {
+  "nom": "13e sens - scène & ciné",
+  "cp": "67210",
+  "ville": "Obernai",
+  "url": "https://13esens.com/"
+ },
+ {
+  "nom": "Les Amphis",
+  "cp": "69120",
+  "ville": "Vaulx-en-Velin",
+  "url": "https://www.lyon.fr/lieu/cinemas-dart-et-dessai/cinema-les-amphis"
+ },
+ {
+  "nom": "Espace Vivans",
+  "cp": "07140",
+  "ville": "Les Vans",
+  "url": "https://espace-vivans.fr/"
+ },
+ {
+  "nom": "Le Travelling",
+  "cp": "34300",
+  "ville": "Agde",
+  "url": "https://cineagde.com/"
+ },
+ {
+  "nom": "Cinéma Pax",
+  "cp": "80120",
+  "ville": "Quend-Plage-Les-Pins",
+  "url": "https://www.cinema-lepax.fr/"
+ },
+ {
+  "nom": "Ciné Toboggan",
+  "cp": "69150",
+  "ville": "Décines-Charpieu",
+  "url": "https://www.letoboggan.com/"
+ },
+ {
+  "nom": "Ciné Lines",
+  "cp": "91490",
+  "ville": "Milly-la-Forêt",
+  "url": "https://www.cine-lines.fr/"
+ },
+ {
+  "nom": "La Lanterne",
+  "cp": "33130",
+  "ville": "Bègles",
+  "url": "https://cinemalalanterne.fr/"
+ },
+ {
+  "nom": "Le Connetable",
+  "cp": "44190",
+  "ville": "Clisson",
+  "url": "https://cinema-leconnetable.fr/"
+ },
+ {
+  "nom": "La Faïencerie",
+  "cp": "60104",
+  "ville": "Creil",
+  "url": "https://faiencerie-theatre.com/cinema"
+ },
+ {
+  "nom": "Cinéma 3 Casino",
+  "cp": "13120",
+  "ville": "Gardanne",
+  "url": "https://www.cinema3casino.fr/"
+ },
+ {
+  "nom": "Cinéma Les Korrigans",
+  "cp": "22200",
+  "ville": "Guingamp",
+  "url": "https://cine-korrigans.fr/"
+ },
+ {
+  "nom": "Le Club",
+  "cp": "35300",
+  "ville": "Fougères",
+  "url": "https://www.cinemafougeres.com/"
+ },
+ {
+  "nom": "REX Centre culturel",
+  "cp": "80100",
+  "ville": "Abbeville",
+  "url": "https://www.cinerex-abbeville.fr/"
+ },
+ {
+  "nom": "Cinéma La Balise",
+  "cp": "29100",
+  "ville": "Douarnenez",
+  "url": "https://www.cinemalabalise.fr/"
+ },
+ {
+  "nom": "Cinéma Le Club Locminé",
+  "cp": "56500",
+  "ville": "Locminé",
+  "url": "https://www.leclubcinema.fr/"
+ },
+ {
+  "nom": "Ciné Breiz",
+  "cp": "22110",
+  "ville": "Rostrenen",
+  "url": "https://www.kreiz-breizh.fr/cinebreizh/"
+ },
+ {
+  "nom": "Le Monaco",
+  "cp": "63300",
+  "ville": "Thiers",
+  "url": "https://thierscinema.fr/"
+ },
+ {
+  "nom": "Cinéma Les Ormeaux",
+  "cp": "85520",
+  "ville": "Jard-sur-Mer",
+  "url": "https://cine-lesormeaux.fr/"
+ },
+ {
+  "nom": "Cinéma Eden-Théâtre",
+  "cp": "13600",
+  "ville": "La Ciotat",
+  "url": "https://edencinemalaciotat.com/"
+ },
+ {
+  "nom": "Cinéparadis Fontainebleau",
+  "cp": "77300",
+  "ville": "Fontainebleau",
+  "url": "https://fontainebleau.cineparadis.fr/"
+ },
+ {
+  "nom": "Cinéparadis Nemours",
+  "cp": "77140",
+  "ville": "Nemours",
+  "url": "https://nemours.cineparadis.fr/"
+ },
+ {
+  "nom": "Cinéma Jeanne d'Arc",
+  "cp": "60300",
+  "ville": "Senlis",
+  "url": "https://cinesenlis.com/"
+ },
+ {
+  "nom": "Maison Pour Tous",
+  "cp": "83440",
+  "ville": "Montauroux",
+  "url": "https://www.mpt-montauroux.com/seances-cinema-montauroux"
+ },
+ {
+  "nom": "Étoile Cinéma Châteaubourg",
+  "cp": "35220",
+  "ville": "Châteaubourg",
+  "url": "https://www.etoilecinema.fr/"
+ },
+ {
+  "nom": "Ciné Théâtre Jacques Bodoin",
+  "cp": "07300",
+  "ville": "Tournon sur Rhône",
+  "url": "https://www.theatre-tournon.fr/le-cinema-tournon-sur-rhone/"
+ },
+ {
+  "nom": "Le Grand Rex",
+  "cp": "75002",
+  "ville": "Paris",
+  "url": "https://www.legrandrex.com/cinema/"
+ },
+ {
+  "nom": "Le Navire",
+  "cp": "26000",
+  "ville": "Valence",
+  "url": "https://www.cinemalenavire.fr/"
+ },
+ {
+  "nom": "Cinéma du Vésinet",
+  "cp": "78110",
+  "ville": "Le Vésinet",
+  "url": "https://theatreduvesinet.fr/le-cinema-jean-marais-du-vesinet/programmation/"
+ },
+ {
+  "nom": "Les 3 Pierrots",
+  "cp": "92210",
+  "ville": "Saint-Cloud",
+  "url": "https://cinema3pierrots.fr/"
+ },
+ {
+  "nom": "Cinéma Vog",
+  "cp": "33430",
+  "ville": "Bazas",
+  "url": "https://www.cinema-bazas.fr/"
+ },
+ {
+  "nom": "Cinéma Les Lumières de la ville",
+  "cp": "74150",
+  "ville": "Rumilly",
+  "url": "https://www.cinerumilly.fr/"
+ },
+ {
+  "nom": "L'Arsenal Cinéma",
+  "cp": "59300",
+  "ville": "Valenciennes",
+  "url": "https://www.larsenalcinema.fr/"
+ },
+ {
+  "nom": "Cinéma Arcs en ciel",
+  "cp": "59190",
+  "ville": "Hazebrouck",
+  "url": "https://www.arcsenciel-cine.fr/"
+ },
+ {
+  "nom": "Ciné Pévèle",
+  "cp": "59242",
+  "ville": "Templeuve-en-Pévèle",
+  "url": "https://www.cinepevele.fr/"
+ },
+ {
+  "nom": "Cinéma Le Manoir",
+  "cp": "85440",
+  "ville": "Talmont Saint Hilaire",
+  "url": "https://cinemalemanoir.fr/"
+ },
+ {
+  "nom": "CinéDuchère",
+  "cp": "69009",
+  "ville": "Lyon",
+  "url": "https://www.cineduchere.fr/"
+ },
+ {
+  "nom": "L'Atalante Morteau",
+  "cp": "25500",
+  "ville": "Morteau",
+  "url": "https://mjcmorteau.com/category/cinema/"
+ },
+ {
+  "nom": "VOX",
+  "cp": "67000",
+  "ville": "Strasbourg",
+  "url": "https://www.cine-vox.com/"
+ },
+ {
+  "nom": "Ciné Pilat",
+  "cp": "42410",
+  "ville": "Pélussin",
+  "url": "https://www.culture-pilatrhodanien.fr/cinepilat"
+ },
+ {
+  "nom": "Cinéma Le Félix",
+  "cp": "40210",
+  "ville": "Labouheyre",
+  "url": "https://www.cinemalefelix.fr/"
+ },
+ {
+  "nom": "Le Quai des Arts",
+  "cp": "42550",
+  "ville": "Usson-en-Forez",
+  "url": "https://www.lequaidesarts.fr/"
+ },
+ {
+  "nom": "CinéCentre",
+  "cp": "28100",
+  "ville": "Dreux",
+  "url": "https://cinecentre.fr/"
+ },
+ {
+  "nom": "Cinéma Alice Guy",
+  "cp": "93000",
+  "ville": "Bobigny",
+  "url": "https://www.cine-aliceguy.fr/"
+ },
+ {
+  "nom": "Getari Enea",
+  "cp": "64210",
+  "ville": "Guéthary",
+  "url": "https://www.getarienea.com/"
+ },
+ {
+  "nom": "Cinéma le Cinq",
+  "cp": "77400",
+  "ville": "Lagny-sur-Marne",
+  "url": "https://www.cinemalecinq.fr/"
+ },
+ {
+  "nom": "L'Estrade de Sabres",
+  "cp": "40630",
+  "ville": "Sabres",
+  "url": "https://www.moncine.fr/nos-cinemas/p7901-lestrade/"
+ },
+ {
+  "nom": "Cinéma le Bretagne",
+  "cp": "35580",
+  "ville": "Guichen",
+  "url": "https://www.cinebretagne.fr/"
+ },
+ {
+  "nom": "Cinéma Saint Denis",
+  "cp": "69004",
+  "ville": "Lyon",
+  "url": "https://www.cinema-saint-denis.fr/"
+ },
+ {
+  "nom": "Cinéma Eden",
+  "cp": "33580",
+  "ville": "Monségur",
+  "url": "https://www.cinema-eden.com/"
+ },
+ {
+  "nom": "Cinénacre",
+  "cp": "14440",
+  "ville": "Douvres-la-Délivrande",
+  "url": "https://www.cinenacre.com/"
+ },
+ {
+  "nom": "Le Méliès",
+  "cp": "64000",
+  "ville": "Pau",
+  "url": "https://lemelies.net/"
+ },
+ {
+  "nom": "Cinéma Le Gulf Stream",
+  "cp": "44500",
+  "ville": "La Baule",
+  "url": "https://www.cinegulfstream.fr/"
+ },
+ {
+  "nom": "L'Alcazar",
+  "cp": "92600",
+  "ville": "Asnières-sur-Seine",
+  "url": "https://www.cinealcazar.fr/"
+ },
+ {
+  "nom": "Alticiné",
+  "cp": "45200",
+  "ville": "Montargis",
+  "url": "https://www.alticine.com/"
+ },
+ {
+  "nom": "Le Sélect",
+  "cp": "92160",
+  "ville": "Antony",
+  "url": "https://www.leselect.ville-antony.fr/"
+ },
+ {
+  "nom": "Cinéma L'Atalante",
+  "cp": "64100",
+  "ville": "Bayonne",
+  "url": "https://atalante-cinema.org/"
+ },
+ {
+  "nom": "Cinéma La Cane",
+  "cp": "35160",
+  "ville": "Montfort-sur-Meu",
+  "url": "https://www.cinemalacane.fr/"
+ },
+ {
+  "nom": "Ciné Le Foyer",
+  "cp": "42220",
+  "ville": "Bourg-Argental",
+  "url": "https://cinelefoyer.com/nos-3-cinemas/bourg-argental/"
+ },
+ {
+  "nom": "Ciné Chaplin",
+  "cp": "42800",
+  "ville": "Rive de Gier",
+  "url": "https://cinema.rivedegier.fr/"
+ },
+ {
+  "nom": "Cinéma Studio 6",
+  "cp": "74100",
+  "ville": "Annemasse",
+  "url": "https://www.cine-annemasse.fr/"
+ },
+ {
+  "nom": "CinéPlanet Antibes",
+  "cp": "06600",
+  "ville": "Antibes",
+  "url": "https://www.cineplanet-antibes.fr/"
+ },
+ {
+  "nom": "Cinéville Laval",
+  "cp": "53000",
+  "ville": "Laval",
+  "url": "https://laval.cineville.fr/programmes/laval"
+ },
+ {
+  "nom": "Cinéville La Roche sur Yon",
+  "cp": "85000",
+  "ville": "La Roche sur Yon",
+  "url": "https://laroche.cineville.fr/programmes/laroche"
+ },
+ {
+  "nom": "Cinéville Le Trèfle",
+  "cp": "67120",
+  "ville": "Dorlisheim",
+  "url": "https://dorlisheim.cineville.fr/programmes/dorlisheim"
+ },
+ {
+  "nom": "Cineville Plourin-Les-Morlaix",
+  "cp": "29600",
+  "ville": "Plourin-les-Morlaix",
+  "url": "https://morlaix.cineville.fr/programmes/morlaix"
+ },
+ {
+  "nom": "Cineville Hénin-Beaumont",
+  "cp": "62110",
+  "ville": "Hénin-Beaumont",
+  "url": "https://henin-beaumont.cineville.fr/PROGRAMMES/HENIN-BEAUMONT"
+ },
+ {
+  "nom": "Cineville Saint-Nazaire",
+  "cp": "44600",
+  "ville": "Saint-Nazaire",
+  "url": "https://saint-nazaire.cineville.fr/programmes/saint-nazaire"
+ },
+ {
+  "nom": "Cineville Concarneau",
+  "cp": "29900",
+  "ville": "Concarneau",
+  "url": "https://concarneau.cineville.fr/programmes/concarneau"
+ },
+ {
+  "nom": "Cinéville Bruz",
+  "cp": "35170",
+  "ville": "Bruz",
+  "url": "https://bruz.cineville.fr/programmes/bruz"
+ },
+ {
+  "nom": "Cinéville Vern",
+  "cp": "35770",
+  "ville": "Vern-sur-Seiche",
+  "url": "https://vern-sur-seiche.cineville.fr/programmes/vern-sur-seiche"
+ },
+ {
+  "nom": "Cinéville St Sébastien",
+  "cp": "44230",
+  "ville": "Saint Sébastien sur Loire",
+  "url": "https://saint-sebastien.cineville.fr/programmes/saint-sebastien"
+ },
+ {
+  "nom": "Cinéma Aurore - Cinewest",
+  "cp": "35500",
+  "ville": "Vitré",
+  "url": "https://www.aurorecinema.fr/"
+ },
+ {
+  "nom": "Cinéma Capitole - Cinewest",
+  "cp": "84130",
+  "ville": "Le Pontet",
+  "url": "https://www.capitolestudios.com/"
+ },
+ {
+  "nom": "Les Toiles du Moun",
+  "cp": "40280",
+  "ville": "Saint Pierre du Mont",
+  "url": "https://www.toilesdumoun.fr/"
+ },
+ {
+  "nom": "Etoile Cinéma Béthune",
+  "cp": "62400",
+  "ville": "Béthune",
+  "url": "https://www.etoilecinemas-bethune.fr/"
+ },
+ {
+  "nom": "Les Balcons de Mougins",
+  "cp": "06250",
+  "ville": "Mougins",
+  "url": "https://lesbalcons.cinewest06.fr/"
+ },
+ {
+  "nom": "Cinéma Liberté",
+  "cp": "83170",
+  "ville": "Brignoles",
+  "url": "https://www.cinema-liberte.fr/"
+ },
+ {
+  "nom": "Cinélac",
+  "cp": "56800",
+  "ville": "Ploërmel",
+  "url": "https://www.cinelac.fr/"
+ },
+ {
+  "nom": "Atlantic Ciné",
+  "cp": "17100",
+  "ville": "Saintes",
+  "url": "https://www.atlantic-cine.fr/"
+ },
+ {
+  "nom": "Cinéma Le Cristal Aurillac",
+  "cp": "15000",
+  "ville": "Aurillac",
+  "url": "https://www.cineaurillac.fr/"
+ },
+ {
+  "nom": "Grand Écran Libourne",
+  "cp": "33500",
+  "ville": "Libourne",
+  "url": "https://www.grandecran.fr/nos-cinemas/p2129-libourne/"
+ },
+ {
+  "nom": "Grand Écran La Teste-de-Buch",
+  "cp": "33260",
+  "ville": "La Teste-de-Buch",
+  "url": "https://www.grandecran.fr/nos-cinemas/p0764-arcachon-la-teste/"
+ },
+ {
+  "nom": "Grand Écran Bergerac",
+  "cp": "24100",
+  "ville": "Bergerac",
+  "url": "https://www.grandecran.fr/nos-cinemas/p7645-bergerac/"
+ },
+ {
+  "nom": "Grand Écran Fontenay-le-Comte",
+  "cp": "85200",
+  "ville": "Fontenay-le-Comte",
+  "url": "https://www.grandecran.fr/nos-cinemas/g034g-fontenay-le-comte/"
+ },
+ {
+  "nom": "Grand Écran Vichy",
+  "cp": "03200",
+  "ville": "Vichy",
+  "url": "https://www.grandecran.fr/nos-cinemas/g028p-vichy/"
+ },
+ {
+  "nom": "Grand Écran La Chapelle sur Erdre",
+  "cp": "44240",
+  "ville": "La Chapelle-sur-Erdre",
+  "url": "https://www.grandecran.fr/nos-cinemas/w4424-la-chapelle-sur-erdre/"
+ },
+ {
+  "nom": "Kinepolis Saint-Julien-lès-Metz",
+  "cp": "57070",
+  "ville": "Saint Julien lès Metz",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-st-julien-les-metz/infos/"
+ },
+ {
+  "nom": "Mégarama Chalon",
+  "cp": "71100",
+  "ville": "Chalon Sur Saône",
+  "url": "https://chalon.megarama.fr/"
+ },
+ {
+  "nom": "Megarama Annecy",
+  "cp": "74600",
+  "ville": "Annecy",
+  "url": "https://annecy.megarama.fr/"
+ },
+ {
+  "nom": "Cinéma Les Arts - Montivilliers",
+  "cp": "76290",
+  "ville": "Montivilliers",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0290-les-arts/"
+ },
+ {
+  "nom": "A l'affiche",
+  "cp": "52000",
+  "ville": "Chaumont",
+  "url": "https://www.noecinemas.com/nos-cinemas/w5200-cinema-a-laffiche/"
+ },
+ {
+  "nom": "Palace Lumière",
+  "cp": "68130",
+  "ville": "Altkirch",
+  "url": "https://www.noecinemas.com/nos-cinemas/p7898-palace-lumiere/"
+ },
+ {
+  "nom": "Multi Rex",
+  "cp": "27300",
+  "ville": "Bernay",
+  "url": "https://www.noecinemas.com/nos-cinemas/p9554-cinema-multi-rex/"
+ },
+ {
+  "nom": "Le Cotentin",
+  "cp": "50500",
+  "ville": "Carentan",
+  "url": "https://www.noecinemas.com/nos-cinemas/p2478-cinema-le-cotentin/"
+ },
+ {
+  "nom": "Le Paris",
+  "cp": "76490",
+  "ville": "Caudebec",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0733-le-paris/"
+ },
+ {
+  "nom": "Morny",
+  "cp": "14800",
+  "ville": "Deauville",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0276-cinema-morny/"
+ },
+ {
+  "nom": "L'Ermitage",
+  "cp": "95330",
+  "ville": "Domont",
+  "url": "https://www.noecinemas.com/nos-cinemas/b0158-cinema-domont/"
+ },
+ {
+  "nom": "Grand Mercure",
+  "cp": "76500",
+  "ville": "Elbeuf",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0613-cinemas-grand-mercure/"
+ },
+ {
+  "nom": "Le Grand Large",
+  "cp": "76400",
+  "ville": "Fécamp",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0713-cinema-le-grand-large/"
+ },
+ {
+  "nom": "Jour de Fête",
+  "cp": "27140",
+  "ville": "Gisors",
+  "url": "https://www.noecinemas.com/nos-cinemas/p2132-gisors-cinema-jour-de-fete/"
+ },
+ {
+  "nom": "L'Aiglon",
+  "cp": "61300",
+  "ville": "L'Aigle",
+  "url": "https://www.noecinemas.com/nos-cinemas/p8088-laiglon/"
+ },
+ {
+  "nom": "Le Grand Bleu",
+  "cp": "83980",
+  "ville": "Lavandou",
+  "url": "https://www.noecinemas.com/nos-cinemas/w8390-cinema-le-grand-bleu/"
+ },
+ {
+  "nom": "Le Palace",
+  "cp": "27700",
+  "ville": "Les Andelys",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0997-cinema-le-palace/"
+ },
+ {
+  "nom": "Le Rex",
+  "cp": "28400",
+  "ville": "Nogent-le-Rotrou",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0297-le-rex/"
+ },
+ {
+  "nom": "Le Mail",
+  "cp": "45300",
+  "ville": "Pithiviers",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0089-cinema-le-mail/"
+ },
+ {
+  "nom": "Le Ciné",
+  "cp": "27500",
+  "ville": "Pont-Audemer",
+  "url": "https://www.noecinemas.com/nos-cinemas/w2750-le-cine-pont-audemer/"
+ },
+ {
+  "nom": "Les 3 Colombiers",
+  "cp": "76330",
+  "ville": "Port-Jérôme-sur-Seine",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0714-les-trois-colombiers/"
+ },
+ {
+  "nom": "L'Ambiance",
+  "cp": "28250",
+  "ville": "Senonches",
+  "url": "https://www.noecinemas.com/nos-cinemas/p2425-lambiance/"
+ },
+ {
+  "nom": "4 Cinémas",
+  "cp": "27200",
+  "ville": "Vernon",
+  "url": "https://www.noecinemas.com/nos-cinemas/p0975-cinema-theatre/"
+ },
+ {
+  "nom": "Les Arches Lumières",
+  "cp": "76190",
+  "ville": "Yvetot",
+  "url": "https://www.noecinemas.com/nos-cinemas/w7619-les-arches-lumiere/"
+ },
+ {
+  "nom": "UGC Bercy",
+  "cp": "75012",
+  "ville": "Paris",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-bercy.html"
+ },
+ {
+  "nom": "UGC Gobelins",
+  "cp": "75013",
+  "ville": "Paris",
+  "url": "https://www.ugc.fr/cinema-ugc-gobelins.html"
+ },
+ {
+  "nom": "UGC Lyon Part Dieu",
+  "cp": "69003",
+  "ville": "Lyon",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-part-dieu.html"
+ },
+ {
+  "nom": "UGC Danton",
+  "cp": "75006",
+  "ville": "Paris",
+  "url": "https://www.ugc.fr/cinema-ugc-danton.html"
+ },
+ {
+  "nom": "UGC Créteil",
+  "cp": "94000",
+  "ville": "Créteil",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-creteil.html"
+ },
+ {
+  "nom": "UGC Les Ecrans de Tourcoing",
+  "cp": "59200",
+  "ville": "Tourcoing",
+  "url": "https://www.ugc.fr/cinema-les-ecrans.html"
+ },
+ {
+  "nom": "UGC Villeneuve d'Ascq",
+  "cp": "59650",
+  "ville": "Villeneuve d'Ascq",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-villeneuve-d-ascq.html"
+ },
+ {
+  "nom": "UGC Strasbourg",
+  "cp": "67100",
+  "ville": "Strasbourg",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-strasbourg.html"
+ },
+ {
+  "nom": "CGR Saint-Saturnin",
+  "cp": "72650",
+  "ville": "Saint-Saturnin",
+  "url": "https://www.cgrcinemas.fr/cinema/p0743-cgr-saint-saturnin-le-mans/"
+ },
+ {
+  "nom": "CGR Narbonne",
+  "cp": "11100",
+  "ville": "Narbonne",
+  "url": "https://www.cgrcinemas.fr/cinema/p1093-cgr-narbonne/"
+ },
+ {
+  "nom": "CGR Tours 2 Lions",
+  "cp": "37000",
+  "ville": "Tours",
+  "url": "https://www.cgrcinemas.fr/horaire-film/p0704-cgr-tours-2-lions/"
+ },
+ {
+  "nom": "CGR Fontaine le Comte",
+  "cp": "86240",
+  "ville": "Fontaine le Comte",
+  "url": "https://www.cgrcinemas.fr/cinema/w8624-cgr-fontaine-le-comte-poitiers/"
+ },
+ {
+  "nom": "CGR Castres",
+  "cp": "81100",
+  "ville": "Castres",
+  "url": "https://www.cgrcinemas.fr/cinema/w0216-cgr-castres-multiplexe/"
+ },
+ {
+  "nom": "CGR La Rochelle Dragon",
+  "cp": "17000",
+  "ville": "La Rochelle",
+  "url": "https://www.cgrcinemas.fr/cinema/p0194-cgr-la-rochelle-dragon/"
+ },
+ {
+  "nom": "CGR Châteauroux",
+  "cp": "36000",
+  "ville": "Châteauroux",
+  "url": "https://www.cgrcinemas.fr/cinema/p7963-cgr-chateauroux/"
+ },
+ {
+  "nom": "CGR Lattes",
+  "cp": "34970",
+  "ville": "Lattes",
+  "url": "https://www.cgrcinemas.fr/cinema/p0703-cgr-lattes/"
+ },
+ {
+  "nom": "CGR Moulins",
+  "cp": "03000",
+  "ville": "Moulins",
+  "url": "https://www.cgrcinemas.fr/cinema/w0310-cgr-moulins/"
+ },
+ {
+  "nom": "CGR Montauban",
+  "cp": "82000",
+  "ville": "Montauban",
+  "url": "https://www.cgrcinemas.fr/cinema/p4956-cgr-montauban/"
+ },
+ {
+  "nom": "CGR Carcassonne Le Colisée",
+  "cp": "11000",
+  "ville": "Carcassonne",
+  "url": "https://www.cgrcinemas.fr/cinema/p0395-cgr-le-colisee-carcassonne/"
+ },
+ {
+  "nom": "CGR Manosque",
+  "cp": "04100",
+  "ville": "Manosque",
+  "url": "https://www.cgrcinemas.fr/cinema/w4100-cgr-manosque/"
+ },
+ {
+  "nom": "CGR Beauvais",
+  "cp": "60000",
+  "ville": "Beauvais",
+  "url": "https://www.cgrcinemas.fr/cinema/p1133-cgr-beauvais/"
+ },
+ {
+  "nom": "CGR Brignais",
+  "cp": "69530",
+  "ville": "Brignais",
+  "url": "https://www.cgrcinemas.fr/cinema/p0905-cgr-brignais-lyon/"
+ },
+ {
+  "nom": "CGR Beaune",
+  "cp": "21200",
+  "ville": "Beaune",
+  "url": "https://www.cgrcinemas.fr/horaire-film/p0199-cgr-beaune/"
+ },
+ {
+  "nom": "CGR Bruay-La-Buissière",
+  "cp": "62700",
+  "ville": "Bruay-La-Buissière",
+  "url": "https://www.cgrcinemas.fr/cinema/p0993-cgr-bruay-la-buissiere/"
+ },
+ {
+  "nom": "CGR Brest le Celtic",
+  "cp": "29200",
+  "ville": "Brest",
+  "url": "https://www.cgrcinemas.fr/cinema/p0151-cgr-brest-le-celtic/"
+ },
+ {
+  "nom": "CGR Cherbourg Odéon",
+  "cp": "50100",
+  "ville": "Cherbourg-en-Cotentin",
+  "url": "https://www.cgrcinemas.fr/cinema/p0221-cgr-cherbourg-odeon/"
+ },
+ {
+  "nom": "CGR Agen",
+  "cp": "47000",
+  "ville": "Agen",
+  "url": "https://www.cgrcinemas.fr/cinema/p0867-cgr-agen/"
+ },
+ {
+  "nom": "CGR Colmar",
+  "cp": "68000",
+  "ville": "Colmar",
+  "url": "https://www.cgrcinemas.fr/cinema/p3829-cgr-colmar/"
+ },
+ {
+  "nom": "Cinéville Quimper",
+  "cp": "29000",
+  "ville": "Quimper",
+  "url": "https://quimper.cineville.fr/programmes/quimper"
+ },
+ {
+  "nom": "UGC Bassins à Flot",
+  "cp": "33300",
+  "ville": "Bordeaux",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-bassins-a-flot.html"
+ },
+ {
+  "nom": "Cinémas Olbia",
+  "cp": "83400",
+  "ville": "Hyères-les-Plamiers",
+  "url": "https://www.cinemasolbia.com/"
+ },
+ {
+  "nom": "La Salamandre",
+  "cp": "29600",
+  "ville": "Morlaix",
+  "url": "https://cinemalasalamandre.fr/"
+ },
+ {
+  "nom": "La Bobine",
+  "cp": "35310",
+  "ville": "Bréal-sous-Montfort",
+  "url": "https://www.cinelabobine35.fr/"
+ },
+ {
+  "nom": "Olympia",
+  "cp": "25300",
+  "ville": "Pontarlier",
+  "url": "https://cinema-pontarlier.fr/"
+ },
+ {
+  "nom": "Espace Gérard Philipe",
+  "cp": "13230",
+  "ville": "Port Saint Saint Louis",
+  "url": "https://www.scenesetcines.fr/les-cinemas/espace-gerard-philipe/presentation-infos-pratiques/"
+ },
+ {
+  "nom": "Ciné Dyke",
+  "cp": "43 000",
+  "ville": "Le Puy-en-Velay",
+  "url": "https://cine-dyke.fr/"
+ },
+ {
+  "nom": "UGC Paris 19",
+  "cp": "75019",
+  "ville": "Paris",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-paris-19.html"
+ },
+ {
+  "nom": "UGC Le Majestic",
+  "cp": "77100",
+  "ville": "Meaux",
+  "url": "https://www.ugc.fr/cinema-ugc-le-majestic.html"
+ },
+ {
+  "nom": "L'Étoile",
+  "cp": "33160",
+  "ville": "Saint-Médard-en-Jalles",
+  "url": "https://www.letoile-saintmedard.fr/"
+ },
+ {
+  "nom": "Cinéma Véo Saint-Chamond",
+  "cp": "42400",
+  "ville": "Saint-Chamond",
+  "url": "https://saint-chamond.veocinemas.fr/"
+ },
+ {
+  "nom": "Le Colisée",
+  "cp": "42330",
+  "ville": "Saint-Galmier",
+  "url": "https://www.lecolisee-saint-galmier.fr/"
+ },
+ {
+  "nom": "Cinéma Les Halles",
+  "cp": "42190",
+  "ville": "Charlieu",
+  "url": "https://charlieu-cinemaleshalles.fr/"
+ },
+ {
+  "nom": "UGC Nantes Atlantis",
+  "cp": "44800",
+  "ville": "Saint-Herblain",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-atlantis.html"
+ },
+ {
+  "nom": "Cinéville Savenay",
+  "cp": "44260",
+  "ville": "Savenay",
+  "url": "https://www.cineville.fr/programmes/savenay"
+ },
+ {
+  "nom": "UGC Mondeville",
+  "cp": "14120",
+  "ville": "Mondeville",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-mondeville.html"
+ },
+ {
+  "nom": "UGC Parly",
+  "cp": "78150",
+  "ville": "Le Chesnay-Rocquencourt",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-parly.html"
+ },
+ {
+  "nom": "L'Entract'",
+  "cp": "31330",
+  "ville": "Grenade",
+  "url": "https://www.grenadecinema.fr/"
+ },
+ {
+  "nom": "Le Casino",
+  "cp": "09300",
+  "ville": "Lavelanet",
+  "url": "https://cinemalecasino-lavelanet.com/"
+ },
+ {
+  "nom": "Pathé  Les 7 Batignolles",
+  "cp": "75017",
+  "ville": "Paris",
+  "url": "https://www.pathe.fr/cinemas/cinema-les-7-batignolles"
+ },
+ {
+  "nom": "Pathé Aéroville",
+  "cp": "95700",
+  "ville": "Roissy-en-France",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-aeroville"
+ },
+ {
+  "nom": "Pathé Amiens",
+  "cp": "80000",
+  "ville": "Amiens",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-amiens"
+ },
+ {
+  "nom": "Pathé Annecy",
+  "cp": "74000",
+  "ville": "Annecy",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-annecy"
+ },
+ {
+  "nom": "Pathé Aquaboulevard",
+  "cp": "75015",
+  "ville": "Paris",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-aquaboulevard/"
+ },
+ {
+  "nom": "Pathé Archamps",
+  "cp": "74160",
+  "ville": "Archamps",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-archamps"
+ },
+ {
+  "nom": "UGC Vélizy",
+  "cp": "78180",
+  "ville": "Vélizy-Villacoublay",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-velizy.html"
+ },
+ {
+  "nom": "Cinéma Majestic Digoin",
+  "cp": "71160",
+  "ville": "Digoin",
+  "url": "https://www.cinemamajestic-digoin.fr/"
+ },
+ {
+  "nom": "Pathé Atlantis",
+  "cp": "44800",
+  "ville": "Saint-Herblain",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-atlantis"
+ },
+ {
+  "nom": "Pathé Aubière",
+  "cp": "63170",
+  "ville": "Aubière",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-aubiere"
+ },
+ {
+  "nom": "Gérard Philipe",
+  "cp": "69200",
+  "ville": "Vénissieux",
+  "url": "https://culture.venissieux.fr/decouvrir-le-cinema-gerard-philipe/"
+ },
+ {
+  "nom": "La Comète",
+  "cp": "51000",
+  "ville": "Châlons-en-Champagne",
+  "url": "https://www.la-comete.fr/infos-pratiques/acces-contacts/"
+ },
+ {
+  "nom": "Pathé Bellecour",
+  "cp": "69002",
+  "ville": "Lyon",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-bellecour/"
+ },
+ {
+  "nom": "CinéSar",
+  "cp": "57400",
+  "ville": "Sarrebourg",
+  "url": "https://www.cinesar-sarrebourg.fr/"
+ },
+ {
+  "nom": "Pathé Boulogne",
+  "cp": "92100",
+  "ville": "Boulogne-Billancourt",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-boulogne"
+ },
+ {
+  "nom": "Pathé Brumath",
+  "cp": "67170",
+  "ville": "Brumath",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-brumath"
+ },
+ {
+  "nom": "Pathé Cap Sud Avignon",
+  "cp": "84000",
+  "ville": "Avignon",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-cap-sud"
+ },
+ {
+  "nom": "Pathé Cap Vert",
+  "cp": "21800",
+  "ville": "Quétigny",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-cap-vert"
+ },
+ {
+  "nom": "Pathé Capucins",
+  "cp": "29200",
+  "ville": "Brest",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-capucins"
+ },
+ {
+  "nom": "Pathé Carré de Soie",
+  "cp": "69120",
+  "ville": "Vaulx en Velin",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-carre-de-soie"
+ },
+ {
+  "nom": "Pathé Conflans",
+  "cp": "78700",
+  "ville": "Conflans-Sainte-Honorine",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-conflans"
+ },
+ {
+  "nom": "Le Clap",
+  "cp": "84500",
+  "ville": "Bollène",
+  "url": "https://le-clap.com/"
+ },
+ {
+  "nom": "Pathé Convention",
+  "cp": "75015",
+  "ville": "Paris",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-convention"
+ },
+ {
+  "nom": "Cinéma Majestic",
+  "cp": "29250",
+  "ville": "Saint-Pol-de-Léon",
+  "url": "https://www.cinema-majestic-29250.com/"
+ },
+ {
+  "nom": "Pathé Dijon",
+  "cp": "21000",
+  "ville": "Dijon",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-dijon"
+ },
+ {
+  "nom": "Pathé Évreux",
+  "cp": "27000",
+  "ville": "Évreux",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-evreux"
+ },
+ {
+  "nom": "Cinéville Pont-l'Abbé",
+  "cp": "29120",
+  "ville": "Pont-l'Abbé",
+  "url": "https://pontlabbe.cineville.fr/programmes/pontlabbe"
+ },
+ {
+  "nom": "UGC Maillot",
+  "cp": "75017",
+  "ville": "Paris",
+  "url": "https://www.ugc.fr/cinema-ugc-cine-cite-maillot.html"
+ },
+ {
+  "nom": "Kinepolis Rouen",
+  "cp": "76100",
+  "ville": "Rouen",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-rouen/infos/"
+ },
+ {
+  "nom": "Kinepolis Amnéville",
+  "cp": "57360",
+  "ville": "Amnéville",
+  "url": "https://kinepolis.fr/cin%C3%A9mas/kinepolis-amneville/info/"
+ },
+ {
+  "nom": "Kinepolis Longwy",
+  "cp": "54400",
+  "ville": "Longwy",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-longwy/infos/"
+ },
+ {
+  "nom": "Kinepolis Mulhouse",
+  "cp": "68100",
+  "ville": "Mulhouse",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-mulhouse/infos/"
+ },
+ {
+  "nom": "Kinepolis Belfort",
+  "cp": "90000",
+  "ville": "Belfort",
+  "url": "https://kinepolis.fr/cin%C3%A9mas/kinepolis-belfort/info/"
+ },
+ {
+  "nom": "Kinepolis Fenouillet",
+  "cp": "31150",
+  "ville": "Fenouillet",
+  "url": "https://kinepolis.fr/cin%C3%A9mas/kinepolis-fenouillet/info/"
+ },
+ {
+  "nom": "Kinepolis Brétigny",
+  "cp": "91220",
+  "ville": "Brétigny-sur-Orge",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-bretigny-sur-orge/infos/"
+ },
+ {
+  "nom": "Kinepolis Servon",
+  "cp": "77170",
+  "ville": "Servon",
+  "url": "https://kinepolis.fr/cin%C3%A9mas/kinepolis-servon/info/"
+ },
+ {
+  "nom": "Pathé Grand Quevilly",
+  "cp": "76120",
+  "ville": "Le Grand Quevilly",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-grand-quevilly"
+ },
+ {
+  "nom": "Kinepolis Nîmes",
+  "cp": "30900",
+  "ville": "Nîmes",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-nimes/infos/"
+ },
+ {
+  "nom": "Pathé Ile Seguin",
+  "cp": "92100",
+  "ville": "Boulogne-Billancourt",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-ile-seguin"
+ },
+ {
+  "nom": "Pathé La Villette",
+  "cp": "75019",
+  "ville": "Paris",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-la-villette"
+ },
+ {
+  "nom": "Kinepolis Thionville",
+  "cp": "57100",
+  "ville": "Thionville",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-thionville/infos/"
+ },
+ {
+  "nom": "Pathé Le Mans",
+  "cp": "72000",
+  "ville": "Le Mans",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-le-mans"
+ },
+ {
+  "nom": "Loft Cinemas",
+  "cp": "86100",
+  "ville": "Châtellerault",
+  "url": "https://www.loftcinemas.com/?hash=home"
+ },
+ {
+  "nom": "Pathé Les Rives de l'Orne - Caen",
+  "cp": "14000",
+  "ville": "Caen",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-les-rives-de-l-orne"
+ },
+ {
+  "nom": "Pathé Levallois",
+  "cp": "92300",
+  "ville": "Levallois-Perret",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-levallois"
+ },
+ {
+  "nom": "Kinepolis Amphithéâtre",
+  "cp": "57000",
+  "ville": "Metz",
+  "url": "https://kinepolis.fr/cin%C3%A9mas/kinepolis-amphi-quartier-muse/info/"
+ },
+ {
+  "nom": "Kinepolis Waves",
+  "cp": "57160",
+  "ville": "Moulins Les Metz",
+  "url": "https://kinepolis.fr/cin%C3%A9mas/kinepolis-waves/info/"
+ },
+ {
+  "nom": "Pathé Mâcon",
+  "cp": "71000",
+  "ville": "Mâcon",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-macon"
+ },
+ {
+  "nom": "Pathe Madeleine",
+  "cp": "13004",
+  "ville": "Marseille",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-madeleine"
+ },
+ {
+  "nom": "Pathé Montataire",
+  "cp": "60160",
+  "ville": "Montataire",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-montataire"
+ },
+ {
+  "nom": "Pathé Nantes",
+  "cp": "44000",
+  "ville": "Nantes",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-nantes"
+ },
+ {
+  "nom": "Kinepolis Bourgoin-Jallieu",
+  "cp": "38300",
+  "ville": "Bourgoin-Jallieu",
+  "url": "https://kinepolis.fr/cin%C3%A9mas/kinepolis-bourgoin-jallieu/info/"
+ },
+ {
+  "nom": "Pathé Odysseum",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-odysseum"
+ },
+ {
+  "nom": "Pathé Orléans",
+  "cp": "45100",
+  "ville": "Orléans",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-orleans"
+ },
+ {
+  "nom": "Kinepolis Nancy",
+  "cp": "54000",
+  "ville": "Nancy",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-nancy/info/"
+ },
+ {
+  "nom": "Pathé Plan De Campagne",
+  "cp": "13170",
+  "ville": "Les Pennes Mirabeau",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-plan-de-campagne"
+ },
+ {
+  "nom": "Pathé Rennes",
+  "cp": "35000",
+  "ville": "Rennes",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-rennes"
+ },
+ {
+  "nom": "Pathé Saran",
+  "cp": "45770",
+  "ville": "Saran",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-saran"
+ },
+ {
+  "nom": "Pathé Tours",
+  "cp": "37100",
+  "ville": "Tours",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-tours"
+ },
+ {
+  "nom": "Pathé Vaise",
+  "cp": "69009",
+  "ville": "Lyon",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-vaise"
+ },
+ {
+  "nom": "Pathé Valence",
+  "cp": "26000",
+  "ville": "Valence",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-valence"
+ },
+ {
+  "nom": "Ociné Saint-Omer",
+  "cp": "62500",
+  "ville": "Saint-Omer",
+  "url": "https://saint-omer.ocine.fr/"
+ },
+ {
+  "nom": "KLUB Metz",
+  "cp": "57000",
+  "ville": "Metz",
+  "url": "https://klubcinema.fr/"
+ },
+ {
+  "nom": "Kinepolis Lomme - Le Château du Cinéma",
+  "cp": "59160",
+  "ville": "Lomme",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-lomme/infos/"
+ },
+ {
+  "nom": "Pathé Valenciennes",
+  "cp": "59300",
+  "ville": "Valenciennes",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-valenciennes"
+ },
+ {
+  "nom": "Pathé Wilson",
+  "cp": "31000",
+  "ville": "Toulouse",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-wilson"
+ },
+ {
+  "nom": "Kinepolis Béziers",
+  "cp": "34500",
+  "ville": "Béziers",
+  "url": "https://kinepolis.fr/cinemas/kinepolis-beziers/info/"
+ },
+ {
+  "nom": "Le Grand Palais",
+  "cp": "42300",
+  "ville": "Roanne",
+  "url": "https://www.legrandpalais.fr/"
+ },
+ {
+  "nom": "Cinéma La Pléiade",
+  "cp": "94230",
+  "ville": "Cachan",
+  "url": "https://www.cinema-lapleiade.fr/"
+ },
+ {
+  "nom": "Pathé Angers",
+  "cp": "49000",
+  "ville": "Angers",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-angers"
+ },
+ {
+  "nom": "Pathé Belle Epine",
+  "cp": "94320",
+  "ville": "Thiais",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-belle-epine"
+ },
+ {
+  "nom": "Pathé Brest / BREST",
+  "cp": "29200",
+  "ville": "Brest",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-brest"
+ },
+ {
+  "nom": "Pathé Comédie",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-comedie"
+ },
+ {
+  "nom": "Pathé Docks Vauban",
+  "cp": "76600",
+  "ville": "Le Havre",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-docks-vauban"
+ },
+ {
+  "nom": "Pathé Gare du Sud",
+  "cp": "06000",
+  "ville": "Nice",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-gare-du-sud"
+ },
+ {
+  "nom": "Pathé Les Rives de L'Orne",
+  "cp": "14000",
+  "ville": "Caen",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-les-rives-de-l-orne"
+ },
+ {
+  "nom": "Pathé Palace",
+  "cp": "75000",
+  "ville": "Paris",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-palace"
+ },
+ {
+  "nom": "Pathé Docks 76",
+  "cp": "76000",
+  "ville": "Rouen",
+  "url": "https://www.pathe.fr/cinemas/cinema-pathe-docks-76"
+ }
+]
