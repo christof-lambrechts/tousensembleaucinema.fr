@@ -8,6 +8,7 @@ const LIENS = require('../data/liens.json');
 // Liens par début de nom et de ville (clés qui commencent par « * »)
 // Sites officiels vérifiés par Culture Relax (TEAC_2027_URL_cinemas.xlsx) : prioritaires
 const SITES = require('../data/sites-cinemas.json');
+const CORRECTIONS = require('../data/corrections.json').filter(x => x.nom);
 const MOTS_VIDES = new Set(['cinema', 'cine', 'cinemas', 'le', 'la', 'les', 'l', 'de', 'du', 'des', 'd', 'et', 'salle', 'espace', 'theatre', 'my']);
 const motsNom = s => norm(s).replace(/[^a-z0-9 ]+/g, ' ').split(' ').filter(w => w && !MOTS_VIDES.has(w));
 function siteOfficiel(c) {
@@ -186,6 +187,9 @@ module.exports = async (req, res) => {
       const site = /^https?:\/\//i.test(c.site || '') ? c.site : (c.site && /\./.test(c.site) ? 'https://' + c.site.replace(/^\/+/, '') : '');
       c.url = site || siteOfficiel(c) || (fiche && fiche.url) || null;
       if (fiche && fiche.lat != null) { c.lat = fiche.lat; c.lng = fiche.lng; }
+      // Corrections envoyées directement par un cinéma : prioritaires sur tout le reste
+      const corr = CORRECTIONS.find(x => norm(c.nom).includes(norm(x.nom)) && (!x.cp || (c.cpSource || c.cp) === x.cp));
+      if (corr) { if (corr.url) c.url = corr.url; if (corr.rue) c.rue = corr.rue; if (corr.lat != null) { c.lat = corr.lat; c.lng = corr.lng; } }
       const ordre = s => (s.jour === 'sam' ? '0' : '1') + s.heure;
       c.seances.sort((a, b) => ordre(a).localeCompare(ordre(b)));
       if (c.cpSource) c.cp = c.cpSource;
